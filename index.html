@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>2V0-17.25 VCP-VCF 9.0 Administrator — Symulator Egzaminu (50 pytań)</title>
+  <link rel="stylesheet" href="styles.css?v=mobile-2" />
+</head>
+<body>
+  <!-- TOP HEADER -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="brandHome" title="Powrót do ekranu startowego">
+        <div class="brand-badge">VCF 9.0</div>
+        <div class="brand-text">
+          <span class="brand-title">2V0-17.25 Exam Simulator</span>
+          <span class="brand-sub">VMware Certified Professional – VCF Administrator</span>
+        </div>
+      </div>
+
+      <div class="topbar-exam-status hidden" id="examStatusHeader">
+        <div class="status-pill">
+          <span class="pill-label">Postęp</span>
+          <strong id="headerProgress">0 / 50</strong>
+        </div>
+        <div class="status-pill timer-pill" id="timerPill">
+          <span class="pill-label">Pozostały czas</span>
+          <strong id="timerDisplay">112:00</strong>
+          <button class="icon-btn-sm" id="pauseTimerBtn" title="Wstrzymaj / Wznów stoper">⏸</button>
+        </div>
+        <button class="btn btn-danger btn-sm" id="finishExamTopBtn">Zakończ egzamin</button>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn btn-ghost btn-sm" id="importCsvOpenBtn" title="Zaimportuj własny plik CSV z Google Sheets">
+          📥 Import CSV
+        </button>
+        <button class="icon-btn" id="themeToggleBtn" title="Przełącz motyw jasny / ciemny">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ===================================================== -->
+    <!-- VIEW 1: START / CONFIG SCREEN                         -->
+    <!-- ===================================================== -->
+    <section id="startView" class="view">
+      <div class="hero-card">
+        <div class="hero-main">
+          <div class="eyebrow">OFICJALNY BLUEPRINT BROADCOM • VCF 9.0</div>
+          <h1>Egzamin Próbny 2V0-17.25</h1>
+          <p class="hero-desc">
+            Interaktywny symulator egzaminu <strong>VMware Cloud Foundation 9.0 Administrator</strong>.
+            Domyślnie losuje <strong>50 pytań</strong> proporcjonalnie ze wszystkich 9 testowanych obszarów
+            blueprintu (Section 2 &amp; Section 4), z opcją losowania odpowiedzi, flagowania, stopera i szczegółowych wyjaśnień po polsku.
+          </p>
+          <div class="hero-cta-row">
+            <button class="btn btn-primary btn-lg" id="startExamBtn">
+              ▶ Rozpocznij egzamin (<span id="startBtnCount">50</span> pytań)
+            </button>
+            <button class="btn btn-secondary btn-lg hidden" id="resumeExamBtn">
+              ↻ Wznów poprzednią sesję
+            </button>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <span class="stat-value" id="bankTotalStat">200</span>
+            <span class="stat-label">Pytań w bazie</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="bankSingleStat">161</span>
+            <span class="stat-label">Single Choice</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="bankMultiStat">39</span>
+            <span class="stat-label">Multi Select</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">300 / 500</span>
+            <span class="stat-label">Próg zaliczenia</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Configuration Grid -->
+      <div class="config-grid">
+        <div class="card">
+          <div class="card-header">
+            <h2>⚙️ Konfiguracja egzaminu</h2>
+          </div>
+
+          <div class="form-group">
+            <label>Liczba pytań</label>
+            <div class="segmented" id="countSelector">
+              <button type="button" class="seg-btn" data-count="20">20 (Szybki)</button>
+              <button type="button" class="seg-btn active" data-count="50">50 (Domyślny)</button>
+              <button type="button" class="seg-btn" data-count="60">60 (Pełny 2V0)</button>
+              <button type="button" class="seg-btn" data-count="200">200 (Cała baza)</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Tryb pracy</label>
+            <div class="mode-cards" id="modeSelector">
+              <label class="mode-card active" data-mode="exam">
+                <input type="radio" name="examMode" value="exam" checked />
+                <div class="mode-title">🎯 Tryb Egzaminacyjny</div>
+                <div class="mode-desc">Odliczanie czasu (jak Pearson VUE). Wynik i wyjaśnienia dopiero po zakończeniu.</div>
+              </label>
+              <label class="mode-card" data-mode="study">
+                <input type="radio" name="examMode" value="study" />
+                <div class="mode-title">📘 Tryb Nauki</div>
+                <div class="mode-desc">Przycisk „Sprawdź odpowiedź” przy każdym pytaniu + natychmiastowe wyjaśnienie (PL).</div>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-row-switches">
+            <label class="switch-row">
+              <input type="checkbox" id="shuffleOptionsChk" checked />
+              <span>Tasuj kolejność opcji A–E przy każdej próbie</span>
+            </label>
+            <label class="switch-row">
+              <input type="checkbox" id="proportionalChk" checked />
+              <span>Dobieraj pytania proporcjonalnie do blueprintu 2V0-17.25</span>
+            </label>
+            <label class="switch-row">
+              <input type="checkbox" id="enableTimerChk" checked />
+              <span>Włącz limit czasu (<span id="computedTimeLabel">112 min</span>)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header row-between">
+            <h2>📚 Obszary egzaminacyjne (Blueprint)</h2>
+            <div class="mini-actions">
+              <button type="button" class="link-btn" id="selectAllObjBtn">Wszystkie</button>
+              <span>•</span>
+              <button type="button" class="link-btn" id="clearAllObjBtn">Wyczyść</button>
+            </div>
+          </div>
+          <div class="objectives-list" id="objectivesFilterList"></div>
+          <div class="filter-footer">
+            Dostępnych pytań w wybranych działach: <strong id="availablePoolCount">100</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Attempt History -->
+      <div class="card" id="historyCard">
+        <div class="card-header row-between">
+          <h2>📈 Historia Twoich prób</h2>
+          <button type="button" class="link-btn danger-text hidden" id="clearHistoryBtn">Wyczyść historię</button>
+        </div>
+        <div id="historyContent" class="empty-state">
+          Brak ukończonych prób. Rozpocznij pierwszy egzamin próbny, aby śledzić postępy!
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- VIEW 2: ACTIVE EXAM VIEW                              -->
+    <!-- ===================================================== -->
+    <section id="examView" class="view hidden">
+      <div class="exam-layout">
+        <!-- Main Question Column -->
+        <div class="question-pane">
+          <div class="progress-track">
+            <div class="progress-fill" id="examProgressBar" style="width: 0%"></div>
+          </div>
+
+          <div class="card question-card">
+            <div class="question-meta">
+              <div class="meta-left">
+                <span class="badge badge-primary" id="qNumberBadge">Pytanie 1 z 50</span>
+                <span class="badge badge-neutral" id="qIdBadge">Q001</span>
+                <span class="badge badge-info" id="qObjBadge">Objective</span>
+                <span class="badge badge-diff" id="qDiffBadge">Średni</span>
+              </div>
+              <button type="button" class="btn btn-flag" id="flagQuestionBtn" title="Skrót klawiszowy: F">
+                🚩 Oznacz do powtórki
+              </button>
+            </div>
+
+            <div class="qtype-banner" id="qTypeBanner">
+              Jednokrotny wybór — wybierz 1 odpowiedź
+            </div>
+
+            <div class="question-text" id="questionText"></div>
+
+            <div class="options-list" id="optionsList"></div>
+
+            <!-- Study mode instant feedback -->
+            <div class="study-feedback hidden" id="studyFeedback">
+              <div class="feedback-header" id="studyFeedbackHeader"></div>
+              <div class="feedback-correct" id="studyFeedbackCorrect"></div>
+              <div class="feedback-expl" id="studyFeedbackExpl"></div>
+            </div>
+
+            <div class="question-footer">
+              <div class="footer-left">
+                <button type="button" class="btn btn-secondary" id="prevBtn">← Poprzednie</button>
+                <button type="button" class="btn btn-outline hidden" id="checkStudyBtn">✓ Sprawdź odpowiedź</button>
+              </div>
+              <div class="footer-hints">Skróty: <code>A–E</code> wybór • <code>←/→</code> nawigacja • <code>F</code> flaga</div>
+              <div class="footer-right">
+                <button type="button" class="btn btn-primary" id="nextBtn">Następne →</button>
+                <button type="button" class="btn btn-success hidden" id="finishExamBottomBtn">✓ Zakończ i oceń</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigator Sidebar -->
+        <aside class="navigator-pane">
+          <div class="card navigator-card">
+            <div class="nav-header">
+              <h3>Nawigator pytań</h3>
+              <span class="nav-summary" id="navAnsweredSummary">0/50</span>
+            </div>
+
+            <div class="nav-filter-tabs" id="navFilterTabs">
+              <button type="button" class="nav-tab active" data-filter="all">Wszystkie</button>
+              <button type="button" class="nav-tab" data-filter="unanswered">Bez odp.</button>
+              <button type="button" class="nav-tab" data-filter="flagged">Z flagą</button>
+            </div>
+
+            <div class="nav-grid" id="navGrid"></div>
+
+            <div class="nav-legend">
+              <span><i class="dot dot-current"></i> Bieżące</span>
+              <span><i class="dot dot-answered"></i> Udzielone</span>
+              <span><i class="dot dot-flagged"></i> Oznaczone</span>
+              <span><i class="dot dot-empty"></i> Brak</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- VIEW 3: RESULTS & REVIEW VIEW                         -->
+    <!-- ===================================================== -->
+    <section id="resultsView" class="view hidden">
+      <div class="card result-hero" id="resultHeroCard">
+        <div class="result-verdict-col">
+          <div class="verdict-badge" id="verdictBadge">ZALICZONY</div>
+          <h1 id="resultHeadline">Gratulacje! Zdałeś egzamin próbny.</h1>
+          <p id="resultSubline"></p>
+          <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="retryWrongBtn">🔁 Powtórz tylko błędne pytania</button>
+            <button type="button" class="btn btn-secondary" id="newExamBtn">✨ Nowy egzamin (50 pytań)</button>
+            <button type="button" class="btn btn-outline" id="printReportBtn">🖨 Drukuj / Zapisz PDF</button>
+            <button type="button" class="btn btn-ghost" id="backToHomeBtn">🏠 Ekran główny</button>
+          </div>
+        </div>
+        <div class="result-metrics-grid">
+          <div class="metric-tile">
+            <span class="metric-label">Wynik skalowany</span>
+            <strong class="metric-big" id="resScaledScore">412</strong>
+            <span class="metric-note">Skala 100–500 (próg 300)</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Wynik procentowy</span>
+            <strong class="metric-big" id="resPercentScore">78%</strong>
+            <span class="metric-note" id="resRawFraction">39 / 50 poprawnych</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Czas rozwiązania</span>
+            <strong class="metric-big" id="resTimeTaken">42:18</strong>
+            <span class="metric-note" id="resModeLabel">Tryb egzaminacyjny</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blueprint Breakdown -->
+      <div class="card">
+        <div class="card-header">
+          <h2>📊 Wyniki według obszarów blueprintu 2V0-17.25</h2>
+        </div>
+        <div class="breakdown-list" id="blueprintBreakdown"></div>
+      </div>
+
+      <!-- Detailed Question Review -->
+      <div class="card">
+        <div class="card-header row-between wrap">
+          <h2>📝 Szczegółowy przegląd odpowiedzi i wyjaśnienia (PL)</h2>
+          <div class="review-filters" id="reviewFilterBtns">
+            <button type="button" class="nav-tab active" data-rfilter="all">Wszystkie (<span id="rfAll">0</span>)</button>
+            <button type="button" class="nav-tab" data-rfilter="wrong">Błędne (<span id="rfWrong">0</span>)</button>
+            <button type="button" class="nav-tab" data-rfilter="correct">Poprawne (<span id="rfCorrect">0</span>)</button>
+            <button type="button" class="nav-tab" data-rfilter="flagged">Oznaczone (<span id="rfFlagged">0</span>)</button>
+          </div>
+        </div>
+        <div class="review-list" id="reviewList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FINISH CONFIRMATION MODAL -->
+  <div class="modal-backdrop hidden" id="finishModal">
+    <div class="modal">
+      <h3>Zakończyć i ocenić egzamin?</h3>
+      <p id="finishModalBody"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" id="cancelFinishBtn">Wróć do pytań</button>
+        <button type="button" class="btn btn-danger" id="confirmFinishBtn">Zakończ i pokaż wynik</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CSV IMPORT MODAL -->
+  <div class="modal-backdrop hidden" id="importModal">
+    <div class="modal modal-lg">
+      <div class="row-between">
+        <h3>📥 Import bazy pytań z Google Sheets (CSV)</h3>
+        <button type="button" class="icon-btn-sm" id="closeImportModalBtn">✕</button>
+      </div>
+      <p class="modal-help">
+        Możesz zaimportować zaktualizowaną zakładkę <code>Baza_Pytan</code> ze swojego arkusza Google Sheets
+        (Plik → Pobierz → Wartości rozdzielane przecinkami <code>.csv</code>), albo wkleić link do opublikowanego CSV.
+      </p>
+      <div class="form-group">
+        <label>Wgraj plik CSV z dysku</label>
+        <input type="file" id="csvFileInput" accept=".csv,text/csv" class="file-input" />
+      </div>
+      <div class="form-group">
+        <label>Lub wklej URL opublikowanego Google Sheets CSV</label>
+        <div class="inline-input-row">
+          <input type="url" id="csvUrlInput" placeholder="https://docs.google.com/spreadsheets/d/.../export?format=csv" />
+          <button type="button" class="btn btn-primary btn-sm" id="fetchCsvUrlBtn">Pobierz</button>
+        </div>
+      </div>
+      <div id="importStatusMsg" class="import-status hidden"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="resetDefaultBankBtn">Przywróć domyślną bazę (200 pytań)</button>
+        <button type="button" class="btn btn-secondary" id="closeImportModalBtn2">Zamknij</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js?v=mobile-2"></script>
+  <script src="app.js?v=mobile-2"></script>
+</body>
+</html>
