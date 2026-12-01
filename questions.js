@@ -7,13 +7,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "Which primary business outcome does VMware Cloud Foundation (VCF) 9.0 deliver when adopting a Modern Private Cloud operating model?",
     "a": "Eliminating the need for physical data center hardware by running exclusively in hyperscaler public clouds",
-    "b": "Separating compute, storage, and network teams into independent management consoles without shared automation",
-    "c": "Replacing all containerized workloads with traditional monolithic virtual machines",
+    "b": "Separating compute, storage, and network teams into independent management consoles without shared automation, for the environment described in this scenario.",
+    "c": "Replacing all containerized workloads with traditional monolithic virtual machines, as the platform mechanism used for this requirement.",
     "d": "Combining the agility and self-service consumption of public cloud with the security, cost predictability, and governance of on-premises infrastructure",
     "e": "",
     "correct": "D",
     "explanation": "Nowoczesna chmura prywatna (Modern Private Cloud) oparta na VCF 9.0 łączy samoobsługę i zwinność znaną z chmury publicznej z przewidywalnością kosztów, bezpieczeństwem, suwerennością danych i spójnym zarządzaniem środowiskiem on-premises.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q002",
@@ -39,13 +40,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "A regulated financial organization must keep sensitive customer databases strictly within national borders while still giving developers Kubernetes-native APIs to deploy modern applications. Which VCF Private Cloud use case best matches this requirement?",
     "a": "Sovereign cloud and modern application platform on private infrastructure",
-    "b": "Edge-only disconnected IoT telemetry",
-    "c": "Legacy bare-metal hosting without virtualization",
+    "b": "Edge-only disconnected IoT telemetry, within the operational scope defined in the question.",
+    "c": "Legacy bare-metal hosting without virtualization, for the environment described in this scenario.",
     "d": "Public cloud bursting without on-premises control planes",
     "e": "",
     "correct": "A",
     "explanation": "VCF realizuje scenariusz chmury suwerennej (Sovereign Cloud) i nowoczesnej platformy aplikacyjnej — dane pozostają w lokalnym centrum danych zgodnie z regulacjami, a deweloperzy korzystają z API Kubernetes (vSphere Supervisor / VKS) i samoobsługi.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q004",
@@ -73,11 +75,12 @@ window.VCF_QUESTION_BANK = [
     "a": "Cloud Admins deploy individual application pods manually while Application Teams configure vSAN disk pools",
     "b": "Cloud Admins operate the VCF fleet, regions, and guardrails while Application Teams consume VMs, Kubernetes clusters, and VPCs via self-service",
     "c": "Both teams share a single root administrator account across all vCenter and NSX instances",
-    "d": "Application teams directly manage ESX host patching and NSX Edge BGP peering",
+    "d": "Application teams directly manage ESX host patching and NSX Edge BGP peering, for the environment described in this scenario.",
     "e": "",
     "correct": "B",
     "explanation": "Model operacyjny VCF 9.0 rozdziela warstwę dostawcy (Cloud Admin / Platform Team zarządzający flotą, regionami, sieciami providera i politykami) od warstwy konsumentów (Application Teams konsumujących zasoby przez samoobsługę w ramach swoich organizacji i projektów).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q006",
@@ -86,14 +89,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "Which statement accurately describes the relationship between a VCF Fleet and a VCF Instance in VMware Cloud Foundation 9.0?",
-    "a": "A VCF Fleet is a single vSphere cluster inside a workload domain",
+    "a": "A VCF Fleet is a single vSphere cluster inside a workload domain, for the environment described in this scenario.",
     "b": "A VCF Instance contains multiple VCF Fleets, each running its own separate VCF Operations deployment",
     "c": "A VCF Fleet is a logical grouping of one or more VCF Instances managed centrally through VCF Operations Fleet Management",
     "d": "A VCF Fleet refers exclusively to air-gapped offline depots used for software downloads",
     "e": "",
     "correct": "C",
     "explanation": "W VCF 9.0 pojęcie VCF Fleet oznacza nadrzędne zgrupowanie jednej lub wielu instancji VCF (VCF Instances) zarządzanych centralnie przez VCF Operations (Fleet Management), z wspólnym SSO, politykami, licencjonowaniem i widocznością operacyjną.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q007",
@@ -118,14 +122,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In a 6-host vSphere cluster, an administrator wants vSphere HA to guarantee enough failover capacity to tolerate the failure of 1 host while automatically calculating reserved capacity as a percentage of total cluster CPU and memory. Which Admission Control policy should be configured?",
-    "a": "Dedicated failover hosts",
-    "b": "Slot policy (powered-on VMs)",
-    "c": "Disabled admission control",
+    "a": "Dedicated failover hosts, within the operational scope defined in the question.",
+    "b": "Slot policy (powered-on VMs), for the environment described in this scenario.",
+    "c": "Disabled admission control, as the platform mechanism used for this requirement.",
     "d": "Cluster resource percentage (with automatic calculation based on Host failures cluster tolerates = 1)",
     "e": "",
     "correct": "D",
     "explanation": "Polityka Admission Control 'Cluster resource percentage' z automatycznym wyliczaniem na podstawie parametru 'Host failures cluster tolerates = 1' rezerwuje odpowiedni procent zasobów CPU i pamięci klastra i jest zalecaną polityką domyślną w vSphere HA.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q009",
@@ -150,14 +155,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "How does vSphere Lifecycle Manager (vLCM) manage ESX host images in VMware Cloud Foundation 9.0 clusters?",
-    "a": "By reinstalling ESX from ISO media during every minor patch cycle",
+    "a": "By reinstalling ESX from ISO media during every minor patch cycle, as the supported approach proposed for this configuration.",
     "b": "Using a single declarative desired-state cluster image composed of an ESX base image, vendor add-on, and optional firmware/components",
-    "c": "Using legacy Update Manager baselines attached individually to each ESX host",
-    "d": "By manually installing VIB packages over SSH on each ESX host",
+    "c": "Using legacy Update Manager baselines attached individually to each ESX host, for the environment described in this scenario.",
+    "d": "By manually installing VIB packages over SSH on each ESX host, as the platform mechanism used for this requirement.",
     "e": "",
     "correct": "B",
     "explanation": "W VCF 9.0 klastry korzystają z vSphere Lifecycle Manager (vLCM) opartego na pojedynczym obrazie klastra (Single Image / desired state), składającym się z bazowego obrazu ESX, Vendor Add-on, opcjonalnych komponentów oraz dodatku Firmware & Drivers Add-on.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q011",
@@ -198,14 +204,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "Which two prerequisites are required before enabling a virtual Trusted Platform Module (vTPM) on a virtual machine in vSphere? (Choose two.)",
-    "a": "vSphere Fault Tolerance must be enabled on the VM",
-    "b": "The VM must use EFI firmware rather than legacy BIOS",
+    "a": "vSphere Fault Tolerance must be enabled on the VM, for the environment described in this scenario.",
+    "b": "The VM must use EFI firmware rather than legacy BIOS, as the platform mechanism used for this requirement.",
     "c": "A Key Provider (such as Native Key Provider or a standard KMS) must be configured in vCenter",
-    "d": "The VM must reside exclusively on an NFS v3 datastore",
-    "e": "The VM must be powered on during vTPM addition",
+    "d": "The VM must reside exclusively on an NFS v3 datastore, as the administrative choice for the requested outcome.",
+    "e": "The VM must be powered on during vTPM addition, for the workload and infrastructure scope described here.",
     "correct": "B, C",
     "explanation": "Dodanie vTPM do maszyny wirtualnej wymaga konfiguracji Key Providera w vCenter (np. vSphere Native Key Provider lub zewnętrznego KMS) do szyfrowania plików domowych VM oraz ustawienia firmware maszyny na EFI (a nie legacy BIOS).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q014",
@@ -214,14 +221,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator wants to share standardized VM templates across multiple vCenter instances in a VCF Fleet so that updates to a template automatically propagate to remote sites. Which vSphere feature should be used?",
-    "a": "Cross-vCenter vMotion of the powered-off template",
+    "a": "Cross-vCenter vMotion of the powered-off template, as the administrative choice for the requested outcome.",
     "b": "A Published Content Library at the primary vCenter and Subscribed Content Libraries at the remote vCenters",
-    "c": "Local VM folders with scheduled OVF manual exports",
-    "d": "vSphere Replication configured on the template VM",
+    "c": "Local VM folders with scheduled OVF manual exports, as the supported approach proposed for this configuration.",
+    "d": "vSphere Replication configured on the template VM, within the operational scope defined in the question.",
     "e": "",
     "correct": "B",
     "explanation": "Mechanizm Published i Subscribed Content Library w vCenter umożliwia automatyczną synchronizację szablonów VM, obrazów OVF/OVA oraz ISO pomiędzy wieloma instancjami vCenter.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q015",
@@ -248,12 +256,13 @@ window.VCF_QUESTION_BANK = [
     "question": "An administrator enables CPU Hot Add on a high-performance multi-socket virtual machine running a NUMA-aware database workload. What side effect must the administrator be aware of regarding virtual NUMA (vNUMA)?",
     "a": "Enabling CPU Hot Add doubles the memory overhead reserved for the VM swap file",
     "b": "Enabling CPU Hot Add disables vNUMA topology exposure to the guest OS by default unless explicitly overridden, potentially reducing NUMA-aware performance",
-    "c": "CPU Hot Add prevents the VM from participating in vSphere vMotion",
-    "d": "CPU Hot Add requires disabling hyperthreading on all ESX hosts in the cluster",
+    "c": "CPU Hot Add prevents the VM from participating in vSphere vMotion, for the workload and infrastructure scope described here.",
+    "d": "CPU Hot Add requires disabling hyperthreading on all ESX hosts in the cluster, as the supported approach proposed for this configuration.",
     "e": "",
     "correct": "B",
     "explanation": "Domyślnie włączenie funkcji CPU Hot Add wyłącza prezentację topologii vNUMA systemowi gościa (chyba że zastosuje się dedykowane ustawienia zaawansowane), co w przypadku baz danych wrażliwych na lokalność pamięci NUMA może pogorszyć wydajność.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q017",
@@ -262,14 +271,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "What is a key architectural difference between VMware vSAN Express Storage Architecture (ESA) and Original Storage Architecture (OSA)?",
-    "a": "vSAN ESA requires an external Fibre Channel SAN array for storing object metadata",
-    "b": "vSAN ESA does not support Storage Policy-Based Management (SPBM)",
-    "c": "vSAN ESA supports hybrid configurations mixing spinning SAS HDDs with SATA SSD cache drives",
+    "a": "vSAN ESA requires an external Fibre Channel SAN array for storing object metadata, as the supported approach proposed for this configuration.",
+    "b": "vSAN ESA does not support Storage Policy-Based Management (SPBM), within the operational scope defined in the question.",
+    "c": "vSAN ESA supports hybrid configurations mixing spinning SAS HDDs with SATA SSD cache drives, for the environment described in this scenario.",
     "d": "vSAN ESA uses a single-tier NVMe storage pool where all drives contribute to both performance and capacity, rather than separate cache and capacity disk groups",
     "e": "",
     "correct": "D",
     "explanation": "vSAN ESA wprowadza jednowarstwową pulę dysków (single-tier Storage Pool) opartą wyłącznie na certyfikowanych dyskach NVMe, eliminując grupy dysków (cache + capacity) znane z OSA oraz zapewniając wyższą wydajność i efektywność przestrzenną.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q018",
@@ -295,13 +305,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "An administrator deploys a 3-host vSAN ESA cluster and assigns a storage policy using RAID-5 Erasure Coding with FTT=1. How does vSAN ESA adaptive RAID-5 handle this 3-host configuration?",
     "a": "The policy fails to apply because RAID-5 strictly requires a minimum of 4 hosts in all vSAN architectures",
-    "b": "vSAN ESA automatically deploys a virtual fourth host on local SD storage",
+    "b": "vSAN ESA automatically deploys a virtual fourth host on local SD storage, as the supported approach proposed for this configuration.",
     "c": "vSAN ESA dynamically uses a 2+1 stripe scheme (3 hosts minimum) for RAID-5, automatically adapting to 4+1 when the cluster scales to 6 or more hosts",
-    "d": "vSAN ESA converts the policy to RAID-0 without redundancy until a fourth host is added",
+    "d": "vSAN ESA converts the policy to RAID-0 without redundancy until a fourth host is added, for the environment described in this scenario.",
     "e": "",
     "correct": "C",
     "explanation": "vSAN ESA wprowadza adaptacyjne RAID-5 (Adaptive RAID-5): już w klastrze 3-węzłowym wykorzystuje schemat 2+1 (zamiast min. 4 hostów jak w OSA), a po rozbudowie klastra do 6+ hostów potrafi przejść na bardziej efektywny schemat 4+1.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q020",
@@ -359,13 +370,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "How does space efficiency (compression) differ in vSAN ESA compared to vSAN OSA?",
     "a": "In vSAN ESA, compression is enabled by default at the top of the storage stack and can be controlled per VM via Storage Policies",
-    "b": "In vSAN ESA, compression requires a dedicated hardware PCIe compression accelerator card",
-    "c": "vSAN ESA does not support any form of compression or space efficiency",
+    "b": "In vSAN ESA, compression requires a dedicated hardware PCIe compression accelerator card, as the administrative choice for the requested outcome.",
+    "c": "vSAN ESA does not support any form of compression or space efficiency, for the workload and infrastructure scope described here.",
     "d": "In vSAN ESA, compression is disabled by default and can only be enabled cluster-wide with deduplication",
     "e": "",
     "correct": "A",
     "explanation": "W vSAN ESA kompresja odbywa się na samym szczycie stosu (przed zapisem i przesłaniem po sieci, co dodatkowo oszczędza pasmo sieciowe), jest domyślnie włączona i można nią sterować granularnie na poziomie polityki Storage Policy dla poszczególnych VM.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q024",
@@ -391,13 +403,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "An administrator needs to configure vSAN Fault Domains in a 12-host cluster distributed evenly across 4 physical server racks so that VMs with FTT=1 (RAID-1) survive an entire rack failure. How should Fault Domains be configured?",
     "a": "Create 4 Fault Domains with 3 hosts each, mapping one Fault Domain per physical rack",
-    "b": "Create 12 Fault Domains with 1 host each",
+    "b": "Create 12 Fault Domains with 1 host each, within the stated VMware Cloud Foundation deployment.",
     "c": "Leave Fault Domains unconfigured because vSAN automatically detects physical rack boundaries via LLDP",
-    "d": "Create 2 Fault Domains with 6 hosts each",
+    "d": "Create 2 Fault Domains with 6 hosts each, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "A",
     "explanation": "Aby przetrwać awarię całej szafy rack przy FTT=1 (wymagane min. 3 domeny awarii: 2n+1), należy utworzyć 4 domeny awarii (po jednej na każdą szafę rack, po 3 hosty w każdej), dzięki czemu repliki i witness nigdy nie trafią do tej samej szafy.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q026",
@@ -406,14 +419,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "What is the purpose of vSAN ESA's native snapshot architecture compared to traditional redo-log (VMFS/vSAN OSA) VM snapshots?",
-    "a": "It requires powering off the VM before creating or deleting a snapshot",
+    "a": "It requires powering off the VM before creating or deleting a snapshot, for the workload and infrastructure scope described here.",
     "b": "It leverages the vSAN ESA log-structured file system (LFS) for high-performance, scalable snapshots with minimal performance impact and fast consolidation",
-    "c": "It limits each VM to a maximum of 2 snapshots",
-    "d": "It stores snapshots exclusively on an external NFS server",
+    "c": "It limits each VM to a maximum of 2 snapshots, within the operational scope defined in the question.",
+    "d": "It stores snapshots exclusively on an external NFS server, for the environment described in this scenario.",
     "e": "",
     "correct": "B",
     "explanation": "vSAN ESA wykorzystuje natywny mechanizm snapshotów oparty na systemie plików LFS (Log-Structured File System), co niemal eliminuje spadek wydajności podczas istnienia migawek i radykalnie przyspiesza ich konsolidację (a także wspiera vSAN Data Protection).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q027",
@@ -438,14 +452,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "What is the minimum recommended Maximum Transmission Unit (MTU) on the physical underlay network carrying NSX GENEVE overlay traffic to avoid packet fragmentation?",
-    "a": "1280 bytes",
-    "b": "1550 bytes",
+    "a": "1280 bytes, as the administrative choice for the requested outcome.",
+    "b": "1550 bytes, for the workload and infrastructure scope described here.",
     "c": "1700 bytes (with 9000 bytes / Jumbo Frames recommended as best practice)",
-    "d": "1500 bytes",
+    "d": "1500 bytes, within the operational scope defined in the question.",
     "e": "",
     "correct": "C",
     "explanation": "Enkapsulacja GENEVE dodaje narzut nagłówków, dlatego minimalna wymagana wartość MTU dla sieci transportowej (underlay) NSX wynosi 1700 bajtów, a najlepszą praktyką jest konfiguracja Jumbo Frames (9000 bajtów).\n-----------------COPILOT odpowiedz------------\nOdpowiedź C zostawiam jako poprawną, ponieważ pytanie mówi o minimalnej wartości rekomendowanej: 1700 B. Ważna korekta do wcześniejszego explanation: formalne minimum wymagane przez NSX to 1600 B, 1700 B jest wartością rekomendowaną, a 9000 B jest zalecane dla optymalnej wydajności, jeśli cały underlay obsługuje jumbo frames.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q029",
@@ -454,14 +469,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VMware NSX multi-tier routing architecture, what is the primary role of a Tier-0 Gateway compared to a Tier-1 Gateway?",
-    "a": "Tier-0 Gateways are only deployed on ESX hosts without requiring NSX Edge nodes",
-    "b": "Tier-0 Gateways connect directly to individual VMs, while Tier-1 Gateways peer via BGP with physical Top-of-Rack routers",
-    "c": "Tier-0 Gateways operate exclusively at Layer 2, while Tier-1 Gateways provide Layer 3 routing",
+    "a": "Tier-0 Gateways are only deployed on ESX hosts without requiring NSX Edge nodes, within the operational scope defined in the question, and under the same stated operational constraints.",
+    "b": "Tier-0 Gateways connect directly to individual VMs, while Tier-1 Gateways peer via BGP with physical Top-of-Rack routers, for the environment described in this scenario.",
+    "c": "Tier-0 Gateways operate exclusively at Layer 2, while Tier-1 Gateways provide Layer 3 routing, as the platform mechanism used for this requirement.",
     "d": "Tier-0 Gateways provide North-South connectivity and dynamic routing (e.g., BGP/OSPF) to the physical underlay, while Tier-1 Gateways provide tenant-level East-West routing and services attached upstream to a Tier-0 Gateway",
     "e": "",
     "correct": "D",
     "explanation": "Brama Tier-0 odpowiada za ruch North-South oraz dynamiczny routing (np. BGP) z fizyczną siecią (Top-of-Rack), natomiast bramy Tier-1 obsługują routing East-West oraz usługi na poziomie tenantów/projektów i łączą się w górę z Tier-0.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q030",
@@ -486,14 +502,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VMware Cloud Foundation 9.0, what is the purpose of an NSX Virtual Private Cloud (VPC)?",
-    "a": "To manage physical server IPMI/iLO out-of-band interfaces",
+    "a": "To manage physical server IPMI/iLO out-of-band interfaces, as the supported approach proposed for this configuration.",
     "b": "To provide a self-contained, multi-tenant virtual network abstraction with automated subnetting, routing, NAT, and security policies consumed natively via vCenter, VCF Automation, and vSphere Supervisor",
-    "c": "To connect vCenter directly to AWS VPCs without any on-premises NSX Manager",
-    "d": "To replace the physical switching fabric with wireless links between ESX hosts",
+    "c": "To connect vCenter directly to AWS VPCs without any on-premises NSX Manager, for the environment described in this scenario.",
+    "d": "To replace the physical switching fabric with wireless links between ESX hosts, as the platform mechanism used for this requirement.",
     "e": "",
     "correct": "B",
     "explanation": "NSX VPC w VCF 9.0 to nowoczesna abstrakcja sieciowa przypominająca chmurę publiczną, zapewniająca izolację wielodostępną (multi-tenant), automatyczne podsieci (Private/Public/Isolated), routing przez Transit Gateway, NAT i polityki bezpieczeństwa bezpośrednio dostępne w vCenter, VCF Automation i vSphere Supervisor.\n-----------------COPILOT odpowiedz------------\nOdpowiedź B jest poprawna. Koryguję jednak terminologię w explanation: oficjalne tryby dostępu subnetów NSX VPC to Private VPC, Private Transit Gateway oraz Public; dodatkowo L2 Only jest dostępne przy VLAN Extension. „Isolated” nie jest oficjalną nazwą trybu subnetu w VCF/NSX 9.x.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q032",
@@ -518,14 +535,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "Where are NSX Distributed Firewall (DFW) rules enforced in a VCF environment?",
-    "a": "Exclusively on the NSX Manager appliance",
+    "a": "Exclusively on the NSX Manager appliance, for the workload and infrastructure scope described here.",
     "b": "At the vNIC level inside the ESX hypervisor kernel for every protected workload",
     "c": "Inside the guest operating system via a required third-party antivirus agent",
     "d": "Only on the physical Top-of-Rack switches",
     "e": "",
     "correct": "B",
     "explanation": "NSX Distributed Firewall (DFW) działa w jądrze hypervisora ESX bezpośrednio na poziomie karty sieciowej vNIC każdej maszyny wirtualnej, umożliwiając mikrosegmentację ruchu East-West bez konieczności kierowania go do centralnego firewalla i bez instalowania agentów w systemie gościa.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q034",
@@ -552,12 +570,13 @@ window.VCF_QUESTION_BANK = [
     "question": "Which two statements accurately describe NSX Edge Nodes and Edge Clusters in a VCF 9.0 deployment? (Choose two.)",
     "a": "NSX Edge Nodes must run directly on bare-metal physical servers and cannot be deployed as virtual appliances",
     "b": "An NSX Edge Cluster provides High Availability and scale-out capacity for centralized routing services across multiple Edge Nodes",
-    "c": "Each individual NSX Overlay Segment requires its own dedicated NSX Edge Cluster",
+    "c": "Each individual NSX Overlay Segment requires its own dedicated NSX Edge Cluster, as the supported approach proposed for this configuration.",
     "d": "NSX Edge Nodes are required to enforce East-West Distributed Firewall rules between two VMs on the same ESX host",
     "e": "NSX Edge Nodes host centralized services such as Tier-0/Tier-1 Service Routers (SR), NAT, and North-South BGP peering",
     "correct": "B, E",
     "explanation": "Węzły NSX Edge (działające jako appliance VM lub bare-metal) realizują scentralizowane usługi (Service Router, BGP, NAT), a klaster NSX Edge Cluster zapewnia im wysoką dostępność (HA) i skalowanie. Reguły DFW działają rozproszone na hostach ESX bez udziału Edge.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q036",
@@ -566,14 +585,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "What is the primary role of the vSphere Supervisor in VMware Cloud Foundation 9.0?",
-    "a": "Acting as an external BGP route reflector for physical core routers",
-    "b": "Providing backup and disaster recovery exclusively for Windows Server physical hosts",
+    "a": "Acting as an external BGP route reflector for physical core routers, within the operational scope defined in the question.",
+    "b": "Providing backup and disaster recovery exclusively for Windows Server physical hosts, for the environment described in this scenario.",
     "c": "Transforming a vSphere cluster into a Kubernetes-native control plane that delivers vSphere Namespaces, VM Service, and vSphere Kubernetes Service (VKS) clusters",
-    "d": "Replacing vCenter Server as the sole management interface for physical server BIOS updates",
+    "d": "Replacing vCenter Server as the sole management interface for physical server BIOS updates, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "C",
     "explanation": "vSphere Supervisor przekształca klaster vSphere w natywną platformę z API Kubernetes, umożliwiając tworzenie przestrzeni nazw (vSphere Namespaces), udostępnianie maszyn wirtualnych przez VM Service oraz deklaratywne wdrażanie klastrów Kubernetes za pomocą vSphere Kubernetes Service (VKS).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q037",
@@ -598,14 +618,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An organization wants its vSphere Supervisor control plane and VKS worker nodes to survive the complete outage of a single vSphere cluster. Which vSphere Supervisor deployment model should the administrator choose?",
-    "a": "Standalone ESX Single-Host Supervisor Deployment",
-    "b": "Nested Supervisor inside a vSAN Witness Appliance",
+    "a": "Standalone ESX Single-Host Supervisor Deployment, as the supported approach proposed for this configuration.",
+    "b": "Nested Supervisor inside a vSAN Witness Appliance, within the operational scope defined in the question.",
     "c": "Three-Zone (Multi-Zone) Supervisor Deployment spanning three vSphere Zones mapped to separate vSphere clusters",
-    "d": "Single-Cluster (1-Zone) Supervisor Deployment",
+    "d": "Single-Cluster (1-Zone) Supervisor Deployment, as the platform mechanism used for this requirement.",
     "e": "",
     "correct": "C",
     "explanation": "Model 3-strefowy (Three-Zone / Multi-Zone Supervisor) rozkłada 3 węzły Supervisor Control Plane (oraz węzły klastrów VKS) na 3 niezależne strefy vSphere Zones (oddzielne klastry vSphere), co chroni warstwę sterowania i obciążenia przed awarią całego klastra.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q039",
@@ -614,14 +635,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "Which two networking stack options are supported for vSphere Supervisor deployments in VCF 9.0? (Choose two.)",
-    "a": "Direct physical Fibre Channel switching for Kubernetes Pod CIDRs",
-    "b": "Token Ring emulated virtual adapters",
-    "c": "NSX with NSX VPC networking",
-    "d": "vSphere Standard Switch (VSS) without any load balancer",
+    "a": "Direct physical Fibre Channel switching for Kubernetes Pod CIDRs, as the platform mechanism used for this requirement.",
+    "b": "Token Ring emulated virtual adapters, within the stated VMware Cloud Foundation deployment.",
+    "c": "NSX with NSX VPC networking, as the administrative choice for the requested outcome.",
+    "d": "vSphere Standard Switch (VSS) without any load balancer, for the workload and infrastructure scope described here.",
     "e": "vSphere Distributed Switch (VDS) networking paired with an external load balancer (such as VMware Avi Load Balancer or HAProxy)",
     "correct": "C, E",
     "explanation": "vSphere Supervisor w VCF 9.0 obsługuje dwa główne modele sieciowe: natywną integrację z NSX (w tym NSX VPC, zalecaną w pełnym VCF) oraz sieć opartą na vSphere Distributed Switch (VDS) wspartą zewnętrznym Load Balancerem (np. VMware Avi Load Balancer).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q040",
@@ -630,14 +652,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "A developer deploying a stateful application on a VKS cluster requires a PersistentVolumeClaim (PVC) with ReadWriteMany (RWX) access mode so multiple pods across different worker nodes can concurrently read and write shared files. Which underlying vSphere storage capability enables native RWX volumes?",
-    "a": "vSphere Content Library ISO attachments",
-    "b": "Local ESX host scratch partitions",
+    "a": "vSphere Content Library ISO attachments, for the workload and infrastructure scope described here.",
+    "b": "Local ESX host scratch partitions, as the supported approach proposed for this configuration.",
     "c": "Standard VMFS 6 block datastores without add-ons",
     "d": "vSAN File Services integrated with the vSphere Container Storage Interface (CSI) driver",
     "e": "",
     "correct": "D",
     "explanation": "Wolumeny blokowe (RWO - ReadWriteOnce) działają na standardowych datastore'ach vSAN/VMFS/NFS przez vSphere CSI, natomiast wolumeny współdzielone ReadWriteMany (RWX) dla wielu podów jednocześnie wymagają włączenia vSAN File Services zintegrowanego z vSphere CSI.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q041",
@@ -647,13 +670,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "How are vSphere Storage Policies exposed to Kubernetes developers inside a vSphere Namespace on a vSphere Supervisor?",
     "a": "As Kubernetes StorageClasses assigned to the vSphere Namespace by the vSphere Administrator",
-    "b": "As Kubernetes Ingress controllers",
+    "b": "As Kubernetes Ingress controllers, as the platform mechanism used for this requirement.",
     "c": "As raw SCSI LUN IDs injected into container environment variables",
-    "d": "As Kubernetes ConfigMaps manually edited by developers",
+    "d": "As Kubernetes ConfigMaps manually edited by developers, as the administrative choice for the requested outcome.",
     "e": "",
     "correct": "A",
     "explanation": "Administrator przypisuje wybrane polityki pamięci masowej (vSphere Storage Policies) do danej przestrzeni nazw vSphere Namespace, a Supervisor automatycznie udostępnia je deweloperom jako obiekty Kubernetes StorageClass.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q042",
@@ -662,14 +686,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "Which two optional Supervisor Services can an administrator install on a vSphere Supervisor to extend Kubernetes cluster functionality? (Choose two.)",
-    "a": "ESX bare-metal PXE boot daemon",
+    "a": "ESX bare-metal PXE boot daemon, as the administrative choice for the requested outcome.",
     "b": "Contour (Kubernetes Ingress controller) or Velero (backup and recovery)",
-    "c": "Harbor (private container image registry)",
-    "d": "vSphere Update Manager legacy baseline server",
+    "c": "Harbor (private container image registry), as the supported approach proposed for this configuration.",
+    "d": "vSphere Update Manager legacy baseline server, within the operational scope defined in the question.",
     "e": "Active Directory Domain Controller FSMO role service",
     "correct": "B, C",
     "explanation": "Supervisor Services (opcjonalne usługi katalogowe uruchamiane na vSphere Supervisor) obejmują m.in. Harbor (rejestr obrazów kontenerów), Contour (Ingress), Velero (kopie zapasowe K8s), External DNS oraz Cert-Manager.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q043",
@@ -679,13 +704,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "A DevOps engineer wants to provision a new upstream-conformant VKS workload cluster declaratively using `kubectl`. Which Cluster API resource specification is used in VCF 9.0 to define the cluster topology, node pools, Kubernetes version (VKR), and VM classes?",
     "a": "An OVF descriptor uploaded directly to the ESX host CLI",
-    "b": "A PowerCLI `New-Datacenter` cmdlet",
+    "b": "A PowerCLI `New-Datacenter` cmdlet, for the environment described in this scenario.",
     "c": "A `Cluster` manifest referencing the built-in `builtin-generic-v3.x` ClusterClass",
-    "d": "An NSX Distributed Firewall Security Group YAML",
+    "d": "An NSX Distributed Firewall Security Group YAML, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "C",
     "explanation": "VKS wykorzystuje Cluster API (CAPI) w modelu ClusterClass — deweloper deklaruje obiekt `Cluster` w YAML, wskazując wbudowany `ClusterClass`, wersję VKR (vSphere Kubernetes Release), klasy VM (VM Classes), klasy storage i pule węzłów.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q044",
@@ -694,14 +720,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "What does a vSphere Administrator configure on a vSphere Namespace to control the maximum compute (CPU/Memory) and storage consumption as well as the allowed VM sizing options for a developer team?",
-    "a": "NSX BGP Autonomous System Numbers",
-    "b": "ESX host BIOS power profiles",
+    "a": "NSX BGP Autonomous System Numbers, within the stated VMware Cloud Foundation deployment.",
+    "b": "ESX host BIOS power profiles, as the administrative choice for the requested outcome.",
     "c": "Namespace Resource Limits, Storage Policies, Permissions (RBAC), and VM Classes",
-    "d": "vCenter Alarm email notifications",
+    "d": "vCenter Alarm email notifications, as the supported approach proposed for this configuration.",
     "e": "",
     "correct": "C",
     "explanation": "Na poziomie vSphere Namespace administrator definiuje granice bezpieczeństwa i zasobów: uprawnienia RBAC (Permissions), limity CPU/RAM/Storage (Capacity and Usage / Resource Limits), przypisane polityki dyskowe (Storage Policies) oraz dozwolone klasy maszyn (VM Classes).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q045",
@@ -729,11 +756,12 @@ window.VCF_QUESTION_BANK = [
     "a": "An internal VCF Offline Depot web server (e.g., HTTPS/HTTP server hosting the downloaded bundles)",
     "b": "A dedicated hardware Fibre Channel HBA connected directly to the VCF Installer VM",
     "c": "A public AWS S3 bucket exposed anonymously over the internet",
-    "d": "VMware Update Manager 6.7 Windows Service",
+    "d": "VMware Update Manager 6.7 Windows Service, for the workload and infrastructure scope described here.",
     "e": "VCF Download Tool (to download product binaries and metadata from an internet-connected machine)",
     "correct": "A, E",
     "explanation": "W środowiskach odizolowanych (air-gapped / dark-site) wykorzystuje się VCF Download Tool (na stacji z dostępem do sieci) do pobrania binariów oraz wewnętrzny serwer VCF Offline Depot (HTTP/HTTPS), z którego VCF Installer i VCF Operations Fleet Management pobierają pakiety.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q047",
@@ -742,14 +770,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "During VCF 9.0 deployment planning using the VCF Installer, an administrator must choose between the Simple and High Availability (HA) deployment models for the VCF Management components (such as VCF Operations, NSX Manager, and VCF Automation). When is the High Availability model recommended?",
-    "a": "Exclusively when deploying an air-gapped Offline Depot",
+    "a": "Exclusively when deploying an air-gapped Offline Depot, for the workload and infrastructure scope described here.",
     "b": "Only for temporary proof-of-concept labs running on a single nested ESX host",
     "c": "For production environments requiring multi-node resiliency (e.g., 3-node NSX Manager cluster, HA VCF Operations, and HA VCF Automation)",
-    "d": "Only when vSAN storage is not used in the Management Domain",
+    "d": "Only when vSAN storage is not used in the Management Domain, for the environment described in this scenario.",
     "e": "",
     "correct": "C",
     "explanation": "Model High Availability (HA) w VCF Installer wdraża wielowęzłowe klastry komponentów zarządzających (np. 3-węzłowy NSX Manager, HA dla VCF Operations i VCF Automation), co jest wymagane w środowiskach produkcyjnych. Model Simple (pojedyncze węzły) służy głównie do środowisk testowych/PoC.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q048",
@@ -762,10 +791,11 @@ window.VCF_QUESTION_BANK = [
     "b": "A pre-installed vSphere Supervisor cluster running on the target ESX hosts",
     "c": "Reliable NTP time synchronization servers reachable by all hosts and appliances",
     "d": "Forward and reverse DNS records (A and PTR) for all ESX hosts and VCF management appliances",
-    "e": "An already-deployed VCF Automation Organization with published blueprints",
+    "e": "An already-deployed VCF Automation Organization with published blueprints, for the workload and infrastructure scope described here.",
     "correct": "A, C, D",
     "explanation": "Przed uruchomieniem wdrożenia VCF 9.0 (Bring-up) niezbędne są: poprawne wpisy DNS (forward A oraz reverse PTR), spójny serwer czasu NTP oraz skonfigurowane sieci VLAN/routing dla Management, vMotion, vSAN i NSX Overlay.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q049",
@@ -790,14 +820,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "Before creating a new VI Workload Domain in SDDC Manager, an administrator prepares 4 newly installed ESX hosts. Which prerequisite object must exist in SDDC Manager before commissioning those hosts?",
-    "a": "A VCF Operations Compliance Pack",
+    "a": "A VCF Operations Compliance Pack, within the operational scope defined in the question.",
     "b": "A Network Pool defining IP ranges, VLANs, and gateways for vMotion and (if applicable) vSAN/NFS traffic",
-    "c": "A vSphere Supervisor Namespace",
-    "d": "A VCF Automation Approval Policy",
+    "c": "A vSphere Supervisor Namespace, as the platform mechanism used for this requirement.",
+    "d": "A VCF Automation Approval Policy, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "B",
     "explanation": "Przed dodaniem (commissioning) nowych hostów ESX do puli wolnych zasobów w SDDC Manager musi istnieć Network Pool, z którego SDDC Manager automatycznie przydzieli adresy IP i VLAN-y dla interfejsów vmkernel (vMotion, vSAN lub NFS).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q051",
@@ -806,14 +837,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "Which two storage types are supported as Principal Storage when deploying a new VI Workload Domain in VMware Cloud Foundation 9.0? (Choose two.)",
-    "a": "VMware vSAN (ESA or OSA)",
+    "a": "VMware vSAN (ESA or OSA), within the stated VMware Cloud Foundation deployment.",
     "b": "Local non-shared SATA boot drives on ESX hosts",
     "c": "USB flash storage attached directly to each ESX host",
-    "d": "SMB/CIFS Windows file shares",
+    "d": "SMB/CIFS Windows file shares, as the supported approach proposed for this configuration.",
     "e": "VMFS on Fibre Channel (FC) or NFS v3",
     "correct": "A, E",
     "explanation": "Jako pamięć podstawowa (Principal Storage) przy tworzeniu VI Workload Domain w VCF obsługiwane są m.in. vSAN (ESA/OSA), NFS v3 oraz VMFS on Fibre Channel (a także vVols w odpowiednich konfiguracjach). Lokalne dyski czy udziały SMB nie są wspierane jako Principal Storage.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q052",
@@ -838,14 +870,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Zaawansowany",
     "qtype": "Single Choice",
     "question": "When configuring VCF Network Gateways and NSX VPC networking for a new workload domain, which prerequisite NSX infrastructure must be deployed before enabling North-South external connectivity for VPCs?",
-    "a": "A standalone vSphere Standard Switch on every ESX host with promiscuous mode enabled",
-    "b": "An external VCF Operations Cloud Proxy inside the management domain",
+    "a": "A standalone vSphere Standard Switch on every ESX host with promiscuous mode enabled, as the platform mechanism used for this requirement.",
+    "b": "An external VCF Operations Cloud Proxy inside the management domain, within the stated VMware Cloud Foundation deployment.",
     "c": "An NSX Edge Cluster (sized appropriately, e.g., Large form factor) with a configured Tier-0 Gateway / Provider Gateway and Transit Gateway",
-    "d": "A vSAN Stretched Cluster Witness Appliance",
+    "d": "A vSAN Stretched Cluster Witness Appliance, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "C",
     "explanation": "Aby umożliwić ruch North-South dla NSX VPC (i vSphere Supervisor z NSX VPC), wymagane jest wdrożenie klastra NSX Edge Cluster (zalecany profil Large dla nowoczesnych obciążeń) oraz skonfigurowanie bramy Tier-0 / Provider Gateway i Transit Gateway.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q054",
@@ -854,14 +887,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "What happens to the NSX Manager deployment when an administrator creates a second VI Workload Domain within the same VCF Instance?",
-    "a": "A brand-new NSX Manager cluster is always forcibly deployed for every single workload domain",
+    "a": "A brand-new NSX Manager cluster is always forcibly deployed for every single workload domain, for the workload and infrastructure scope described here.",
     "b": "The administrator can choose to either deploy a new NSX Manager cluster dedicated to the workload domain or share an existing VI Workload Domain NSX Manager cluster",
-    "c": "All VI Workload Domains must share the Management Domain NSX Manager cluster without exception",
-    "d": "NSX is optional and cannot be deployed on additional VI Workload Domains",
+    "c": "All VI Workload Domains must share the Management Domain NSX Manager cluster without exception, within the operational scope defined in the question.",
+    "d": "NSX is optional and cannot be deployed on additional VI Workload Domains, for the environment described in this scenario.",
     "e": "",
     "correct": "B",
     "explanation": "W instancji VCF domena zarządzająca (Management Domain) ma własny klaster NSX Manager, natomiast przy tworzeniu kolejnych VI Workload Domains administrator może wdrożyć nowy dedykowany klaster NSX Manager lub współdzielić istniejący klaster NSX Manager z innej domeny VI Workload Domain.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q055",
@@ -886,14 +920,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "Before enabling vSphere Supervisor on a VCF 9.0 Workload Domain cluster using NSX VPC networking, which specific step must be completed so that VKS cluster images can be distributed to the Supervisor?",
-    "a": "Upload raw Docker tarballs directly to the SDDC Manager `/tmp` directory",
+    "a": "Upload raw Docker tarballs directly to the SDDC Manager `/tmp` directory, as the administrative choice for the requested outcome.",
     "b": "Create and synchronize a vSphere Content Library subscribed to the VKS/Kubernetes image repository (or local offline library) and associate it with Supervisor Content Distribution",
-    "c": "Disable vSphere DRS on the target workload cluster",
-    "d": "Remove the Tier-0 Gateway from the NSX Edge Cluster",
+    "c": "Disable vSphere DRS on the target workload cluster, as the supported approach proposed for this configuration.",
+    "d": "Remove the Tier-0 Gateway from the NSX Edge Cluster, within the operational scope defined in the question.",
     "e": "",
     "correct": "B",
     "explanation": "Aby vSphere Supervisor mógł wdrażać klastry VKS (vSphere Kubernetes Service), należy utworzyć i zsynchronizować Content Library z obrazami VKR (vSphere Kubernetes Releases) oraz przypisać ją w sekcji Supervisor Management -> Content Distribution.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q057",
@@ -918,14 +953,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "When preparing hosts for a VCF 9.0 deployment or Workload Domain expansion, which statement regarding ESX host installation and configuration is correct?",
-    "a": "ESX hosts must have SSH permanently disabled during initial commissioning",
+    "a": "ESX hosts must have SSH permanently disabled during initial commissioning, within the stated VMware Cloud Foundation deployment.",
     "b": "ESX hosts should remain completely bare-metal without any operating system because VCF Installer flashes BIOS and installs ESX via IPMI",
     "c": "ESX hosts must be pre-installed with the supported VCF 9.0 BOM ESX version, configured with management IP, hostname, DNS, NTP, and valid SSL thumbprint/credentials",
     "d": "ESX hosts must already be joined to an active vSphere HA/DRS cluster before commissioning into SDDC Manager",
     "e": "",
     "correct": "C",
     "explanation": "Przed commissioningiem hosty ESX muszą mieć zainstalowaną zgodną z BOM wersję ESX oraz skonfigurowaną sieć zarządzającą (IP, maska, brama, VLAN), nazwę FQDN, DNS, NTP oraz dostęp/poświadczenia, natomiast nie mogą być jeszcze w klastrze vCenter (dla greenfield).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q059",
@@ -935,13 +971,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Multi Select (2)",
     "question": "An administrator is deploying a VCF 9.0 Consolidated Architecture (single Management Domain hosting both management appliances and tenant workloads) vs. a Standard Architecture (separate Management and VI Workload Domains). Which two statements accurately compare these models? (Choose two.)",
     "a": "Standard Architecture provides stronger lifecycle, blast-radius, and RBAC isolation by separating management workloads from tenant workloads in dedicated Workload Domains",
-    "b": "Consolidated Architecture cannot later be expanded with additional VI Workload Domains",
-    "c": "Standard Architecture eliminates the need for a Management Domain altogether",
-    "d": "Consolidated Architecture requires a minimum of 16 ESX hosts",
+    "b": "Consolidated Architecture cannot later be expanded with additional VI Workload Domains, within the operational scope defined in the question.",
+    "c": "Standard Architecture eliminates the need for a Management Domain altogether, for the environment described in this scenario.",
+    "d": "Consolidated Architecture requires a minimum of 16 ESX hosts, as the platform mechanism used for this requirement.",
     "e": "Consolidated Architecture uses resource pools within the Management Domain cluster to separate management appliances from user workloads",
     "correct": "A, E",
     "explanation": "Architektura Standard oddziela domenę zarządzającą od domen roboczych (VI Workload Domains), zwiększając izolację, bezpieczeństwo i elastyczność LCM. Architektura Consolidated uruchamia obciążenia użytkowników w wydzielonych Resource Pools domeny zarządzającej (i można ją później rozbudować o kolejne VI Workload Domains).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q060",
@@ -969,11 +1006,12 @@ window.VCF_QUESTION_BANK = [
     "a": "Running exclusively as a container inside a tenant VKS worker node",
     "b": "Installed directly as a Windows Service on an Active Directory Domain Controller",
     "c": "Embedded / integrated mode running on the Management Domain vCenter appliance",
-    "d": "Embedded inside an NSX Edge Transport Node",
+    "d": "Embedded inside an NSX Edge Transport Node, for the environment described in this scenario.",
     "e": "External High Availability appliance cluster (3-node cluster) deployed in the Management Domain",
     "correct": "C, E",
     "explanation": "VCF Identity Broker w VCF 9.0 może działać w dwóch trybach: wbudowanym (embedded/integrated w vCenter domeny zarządzającej — dla mniejszych środowisk) lub jako zewnętrzny, wysoko dostępny 3-węzłowy klaster appliance (external HA cluster) w domenie zarządzającej.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q062",
@@ -984,12 +1022,13 @@ window.VCF_QUESTION_BANK = [
     "question": "An administrator needs to reconfigure VCF Single Sign-On (SSO) to switch from an external LDAP directory to a new OIDC enterprise identity provider. What prerequisite action must be performed before configuring the new VCF SSO identity provider?",
     "a": "Reset / delete the existing VCF SSO and Identity Broker configuration in VCF Operations before performing the new SSO configuration",
     "b": "Manually delete the `sso.conf` file via SSH on every vCenter and NSX node simultaneously",
-    "c": "Reinstall all ESX hosts in the Management Domain from scratch",
-    "d": "Remove all Workload Domains from the VCF Fleet",
+    "c": "Reinstall all ESX hosts in the Management Domain from scratch, within the stated VMware Cloud Foundation deployment.",
+    "d": "Remove all Workload Domains from the VCF Fleet, as the administrative choice for the requested outcome.",
     "e": "",
     "correct": "A",
     "explanation": "Aby zmienić lub ponownie skonfigurować dostawcę tożsamości VCF SSO w VCF 9.0, należy najpierw wyczyścić/zresetować istniejącą konfigurację VCF SSO i Identity Broker, zanim przeprowadzi się nową konfigurację.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q063",
@@ -998,14 +1037,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VCF 9.0, how are Fleet Management responsibilities divided between VCF Operations (Fleet Management) and SDDC Manager?",
-    "a": "SDDC Manager is completely removed in VCF 9.0 and no longer exists in any VCF Instance",
+    "a": "SDDC Manager is completely removed in VCF 9.0 and no longer exists in any VCF Instance, as the administrative choice for the requested outcome.",
     "b": "VCF Operations Fleet Management centrally manages Fleet-level components (VCF Operations, Logs, Networks, Automation, Identity Broker), licensing, SSO, and multi-instance visibility, while SDDC Manager orchestrates VCF Instance infrastructure (vCenter, NSX, ESX, Workload Domains)",
-    "c": "SDDC Manager handles all multi-instance Fleet Operations, while VCF Operations only collects CPU graphs",
-    "d": "VCF Operations Fleet Management replaces vCenter for powering on individual VMs",
+    "c": "SDDC Manager handles all multi-instance Fleet Operations, while VCF Operations only collects CPU graphs, as the supported approach proposed for this configuration.",
+    "d": "VCF Operations Fleet Management replaces vCenter for powering on individual VMs, within the operational scope defined in the question, and under the same stated operational constraints.",
     "e": "",
     "correct": "B",
     "explanation": "W VCF 9.0 VCF Operations (Fleet Management) zarządza warstwą floty (VCF Operations, Logs, Networks, Automation, Identity Broker, licencjonowanie, SSO, certyfikaty/hasła floty i widok wielu instancji), natomiast SDDC Manager w każdej instancji VCF nadal orkiestruje infrastrukturą (domeny robocze, vCenter, NSX, ESX).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q064",
@@ -1014,14 +1054,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator is preparing to upgrade a VCF 9.x instance to a newer release. After synchronizing the offline depot, only the SDDC Manager upgrade bundle appears ready to apply, while vCenter, NSX, and ESX target bundles are not yet actionable. Why does this occur?",
-    "a": "ESX hosts must always be upgraded before SDDC Manager and vCenter",
+    "a": "ESX hosts must always be upgraded before SDDC Manager and vCenter, within the operational scope defined in the question.",
     "b": "SDDC Manager must be upgraded first in the VCF Instance upgrade sequence before target component bundles (NSX, vCenter, ESX) become available to apply",
-    "c": "Licensing must be temporarily removed during upgrades",
-    "d": "The offline depot is corrupted and must be completely wiped",
+    "c": "Licensing must be temporarily removed during upgrades, as the platform mechanism used for this requirement.",
+    "d": "The offline depot is corrupted and must be completely wiped, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "B",
     "explanation": "W cyklu życia instancji VCF (LCM) SDDC Manager musi zostać zaktualizowany jako pierwszy, aby poznał nowy Bill of Materials (BOM) i udostępnił kolejne pakiety aktualizacyjne dla NSX, vCenter i hostów ESX.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q065",
@@ -1030,14 +1071,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "What is the standard supported upgrade order for core infrastructure components inside a VCF Workload Domain after SDDC Manager itself has been upgraded?",
-    "a": "NSX -> vCenter Server -> ESX Hosts",
+    "a": "NSX -> vCenter Server -> ESX Hosts, within the stated VMware Cloud Foundation deployment.",
     "b": "Any random order, as VCF enforces no component upgrade dependencies",
-    "c": "vCenter Server -> ESX Hosts -> NSX",
-    "d": "ESX Hosts -> vCenter Server -> NSX",
+    "c": "vCenter Server -> ESX Hosts -> NSX, for the workload and infrastructure scope described here.",
+    "d": "ESX Hosts -> vCenter Server -> NSX, as the supported approach proposed for this configuration.",
     "e": "",
     "correct": "A",
     "explanation": "Standardowa, wspierana kolejność aktualizacji komponentów w domenie VCF (po aktualizacji SDDC Manager) to: NSX -> vCenter Server -> ESX Hosts (przy czym Management Domain zawsze aktualizowany jest przed VI Workload Domains).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q066",
@@ -1046,14 +1088,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "An enterprise security policy requires replacing all default self-signed certificates across VCF 9.0 components with enterprise CA-signed certificates. Which two certificate authority integration options are supported for managing certificates in VCF? (Choose two.)",
-    "a": "Let's Encrypt HTTP-01 automated renewal directly from ESX host SSH",
-    "b": "Automated integration with Microsoft Certificate Authority (MSCA) or OpenSSL CA",
+    "a": "Let's Encrypt HTTP-01 automated renewal directly from ESX host SSH, as the supported approach proposed for this configuration.",
+    "b": "Automated integration with Microsoft Certificate Authority (MSCA) or OpenSSL CA, within the operational scope defined in the question.",
     "c": "Manual CSR generation from VCF Operations / SDDC Manager followed by uploading externally signed certificates from a third-party/enterprise CA",
     "d": "Manually overwriting PEM files inside vCenter root partitions via SCP without registering them in VCF",
-    "e": "Sharing a single wildcard certificate private key with public GitHub repositories",
+    "e": "Sharing a single wildcard certificate private key with public GitHub repositories, within the stated VMware Cloud Foundation deployment.",
     "correct": "B, C",
     "explanation": "VCF wspiera zarówno automatyczną integrację z Microsoft CA (MSCA) / OpenSSL CA, jak i proces wygenerowania CSR przez panel zarządzania certyfikatami (VCF Operations / SDDC Manager), podpisania przez zewnętrzne CA oraz zaimportowania podpisanych certyfikatów.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q067",
@@ -1065,11 +1108,12 @@ window.VCF_QUESTION_BANK = [
     "a": "Directly inside the ESX DCUI console on host 1",
     "b": "Only by opening a Broadcom Support ticket for every password change",
     "c": "Inside VCF Operations under Fleet Management (Passwords / Locker / Component Lifecycle details)",
-    "d": "Through NSX Distributed Firewall rule comments",
+    "d": "Through NSX Distributed Firewall rule comments, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "C",
     "explanation": "Zarządzanie hasłami i poświadczeniami komponentów warstwy floty (VCF Operations, Logs, Networks, Automation, Identity Broker) odbywa się centralnie w VCF Operations -> Fleet Management, natomiast hasła komponentów instancji (vCenter, NSX, ESX) są zarządzane/rotowane przez SDDC Manager i zintegrowane z widokiem zarządzania hasłami.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q068",
@@ -1078,14 +1122,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator rotates the `root` password of an ESX host directly through the ESX Host Client instead of using VCF Password Management. Shortly afterward, lifecycle and health checks fail due to credential mismatch. Which Password Management action restores synchronization?",
-    "a": "Decommission and re-image the ESX host",
-    "b": "Schedule Auto-Rotate",
+    "a": "Decommission and re-image the ESX host, for the workload and infrastructure scope described here.",
+    "b": "Schedule Auto-Rotate, as the supported approach proposed for this configuration.",
     "c": "Remediate Password (updating the stored credential in VCF / SDDC Manager to match or reset the out-of-sync password)",
-    "d": "Reset the VCF Identity Broker",
+    "d": "Reset the VCF Identity Broker, for the environment described in this scenario.",
     "e": "",
     "correct": "C",
     "explanation": "Gdy hasło komponentu zostało zmienione poza panelem VCF (out-of-band) lub wygasło i straciło synchronizację, należy użyć funkcji Remediate w zarządzaniu hasłami, aby zsynchronizować lub zresetować poświadczenia w bazie VCF.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q069",
@@ -1094,14 +1139,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "How is licensing managed in VMware Cloud Foundation 9.0?",
-    "a": "VCF 9.0 requires no licensing once deployed behind a corporate firewall",
-    "b": "Licenses are bound permanently to individual VM MAC addresses",
+    "a": "VCF 9.0 requires no licensing once deployed behind a corporate firewall, for the environment described in this scenario, and under the same stated operational constraints.",
+    "b": "Licenses are bound permanently to individual VM MAC addresses, as the platform mechanism used for this requirement, and under the same stated operational constraints.",
     "c": "Licensing is centrally managed through VCF Operations using unified VCF 9.0 license files (via connected Broadcom Business Services or offline license file registration), covering core VCF components while specialized add-ons (like vDefend or Avi) are licensed separately",
-    "d": "Each individual product (vCenter, ESX, vSAN, NSX, Operations, Automation) requires purchasing and entering separate legacy perpetual keys in each UI",
+    "d": "Each individual product (vCenter, ESX, vSAN, NSX, Operations, Automation) requires purchasing and entering separate legacy perpetual keys in each UI, as the administrative choice for the requested outcome.",
     "e": "",
     "correct": "C",
     "explanation": "VCF 9.0 wprowadza scentralizowane, ujednolicone zarządzanie licencjami przez VCF Operations (z obsługą rejestracji online przez VCF Business Services lub offline za pomocą pliku licencyjnego). Licencja core VCF pokrywa główne komponenty stosu, natomiast dodatki zaawansowane (np. VMware vDefend, Avi Load Balancer, VMware Live Recovery) są licencjonowane oddzielnie.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q070",
@@ -1111,13 +1157,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "An organization operates an existing standalone vSphere 9.0 environment (vCenter + ESX clusters) and wants to bring it under VCF 9.0 management without migrating VMs to brand-new hardware. Which capability supports onboarding this existing vCenter into VCF?",
     "a": "VCF Installer brownfield conversion (for Management Domain) or importing an existing vCenter into a VCF Fleet as a VI Workload Domain via VCF Operations / SDDC Manager",
-    "b": "vCenter Converter P2V migration into an OVA template",
-    "c": "Exporting the vCenter PostgreSQL database and importing it into NSX Manager",
-    "d": "Creating a Subscribed Content Library pointing to the old vCenter",
+    "b": "vCenter Converter P2V migration into an OVA template, for the workload and infrastructure scope described here.",
+    "c": "Exporting the vCenter PostgreSQL database and importing it into NSX Manager, as the supported approach proposed for this configuration.",
+    "d": "Creating a Subscribed Content Library pointing to the old vCenter, within the operational scope defined in the question.",
     "e": "",
     "correct": "A",
     "explanation": "VCF 9.0 wspiera migrację/import istniejących środowisk (brownfield): istniejące vSphere można skonwertować do domeny zarządzającej za pomocą VCF Installer albo zaimportować istniejący vCenter jako domenę roboczą (VI Workload Domain) z poziomu VCF Operations / SDDC Manager.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q071",
@@ -1126,14 +1173,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Zaawansowany",
     "qtype": "Multi Select (2)",
     "question": "Before importing an existing vCenter Server into VMware Cloud Foundation 9.0 as a Workload Domain, which two prerequisites must be validated? (Choose two.)",
-    "a": "All existing datastores must be wiped and reformatted to vSAN OSA",
-    "b": "The imported vCenter must be renamed to `sddc-manager.local`",
+    "a": "All existing datastores must be wiped and reformatted to vSAN OSA, within the operational scope defined in the question.",
+    "b": "The imported vCenter must be renamed to `sddc-manager.local`, for the environment described in this scenario.",
     "c": "The existing vCenter Server and its managed ESX hosts must run versions compatible with the target VCF 9.0 Bill of Materials (BOM)",
     "d": "All clusters managed by the imported vCenter must use supported vSphere Distributed Switches (VDS) and vLCM single-image management (no unsupported legacy configurations)",
     "e": "All running production VMs on the imported vCenter must be permanently powered off during the import process",
     "correct": "C, D",
     "explanation": "Import istniejącego vCenter nie wymaga wyłączania maszyn produkcyjnych ani kasowania danych, ale wymaga zgodności wersji vCenter i ESX z BOM VCF 9.0 oraz spełnienia wymagań topologicznych (m.in. VDS, zarządzanie obrazem vLCM, brak nieobsługiwanych konfiguracji).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q072",
@@ -1142,14 +1190,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator needs to apply an urgent security patch to vCenter Server immediately without waiting for a full VCF Bill of Materials (BOM) release upgrade. Which VCF Lifecycle Management capability addresses this need?",
-    "a": "Deleting and redeploying the Workload Domain from scratch",
+    "a": "Deleting and redeploying the Workload Domain from scratch, within the stated VMware Cloud Foundation deployment.",
     "b": "Rolling back the Management Domain to an older snapshot",
     "c": "Flexible / Async Patching (applying out-of-band supported security patches through VCF Lifecycle Management)",
-    "d": "Disabling SDDC Manager permanently",
+    "d": "Disabling SDDC Manager permanently, as the supported approach proposed for this configuration.",
     "e": "",
     "correct": "C",
     "explanation": "Mechanizm Async Patching (elastyczne łatki bezpieczeństwa poza pełnym cyklem wydawniczym BOM) pozwala bezpiecznie i w sposób wspierany przez VCF zainstalować pilną łatkę bezpieczeństwa (np. dla vCenter, NSX lub ESX) przy zachowaniu integralności ścieżki aktualizacji LCM.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q073",
@@ -1158,14 +1207,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "Which step should an administrator ALWAYS execute in VCF Lifecycle Management immediately before initiating a component upgrade across a Management or Workload Domain?",
-    "a": "Disable all vSphere HA and DRS alarms",
+    "a": "Disable all vSphere HA and DRS alarms, as the supported approach proposed for this configuration.",
     "b": "Run Upgrade Prechecks and verify recent file-based SFTP backups of VCF management components",
-    "c": "Remove the vCenter Server from Active Directory",
+    "c": "Remove the vCenter Server from Active Directory, for the environment described in this scenario.",
     "d": "Power off all tenant virtual machines in the workload domain",
     "e": "",
     "correct": "B",
     "explanation": "Zawsze przed rozpoczęciem aktualizacji w VCF LCM należy uruchomić Upgrade Prechecks (wykrywające problemy z certyfikatami, hasłami, miejscem na dysku, zdrowiem vSAN czy NTP) oraz zweryfikować aktualne kopie plikowe (file-based SFTP backups) dla SDDC Manager, vCenter i NSX Manager (zwykłe snapshoty działających VM nie są wspieraną metodą backupu).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q074",
@@ -1174,14 +1224,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator configures Role-Based Access Control (RBAC) in VCF 9.0 so that a junior operations engineer can inspect Fleet inventory, health alerts, and logs, but cannot initiate lifecycle upgrades or rotate system passwords. Which principle is being enforced?",
-    "a": "Shared Administrator super-user delegation",
-    "b": "Mandatory root SSH access with sudoers override",
+    "a": "Shared Administrator super-user delegation, as the platform mechanism used for this requirement.",
+    "b": "Mandatory root SSH access with sudoers override, within the stated VMware Cloud Foundation deployment.",
     "c": "Least Privilege via read-only / viewer role assignment mapped to an enterprise identity group",
-    "d": "Anonymous guest access with IP filtering",
+    "d": "Anonymous guest access with IP filtering, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "C",
     "explanation": "Przypisanie grupy katalogowej (z VCF Identity Broker) do roli o uprawnieniach tylko do odczytu (Viewer / Read-Only) realizuje zasadę najmniejszych uprawnień (Least Privilege) — użytkownik widzi inwentarz, alerty i logi, ale nie może wykonywać operacji modyfikujących LCM czy haseł.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q075",
@@ -1222,14 +1273,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In a VCF Operations analytics cluster, what is the primary difference between High Availability (HA) and Continuous Availability (CA)?",
-    "a": "CA only backs up dashboards to CSV files, whereas HA replicates live metrics",
-    "b": "HA is used only for VCF Operations for Logs, while CA is used only for NSX Manager",
-    "c": "HA requires a Witness node in a third site, while CA runs on a single node",
+    "a": "CA only backs up dashboards to CSV files, whereas HA replicates live metrics, as the administrative choice for the requested outcome, and under the same stated operational constraints.",
+    "b": "HA is used only for VCF Operations for Logs, while CA is used only for NSX Manager, for the workload and infrastructure scope described here.",
+    "c": "HA requires a Witness node in a third site, while CA runs on a single node, as the supported approach proposed for this configuration.",
     "d": "HA protects against the loss of 1 analytics node using a Primary and Primary Replica node; CA stretches analytics nodes across two fault domains with a dedicated Witness node to survive the loss of an entire fault domain",
     "e": "",
     "correct": "D",
     "explanation": "W klastrze VCF Operations High Availability (HA) chroni przed awarią pojedynczego węzła (poprzez Primary + Primary Replica), natomiast Continuous Availability (CA) dzieli klaster na 2 domeny awarii (Fault Domains) wsparte węzłem Witness, umożliwiając przetrwanie awarii całej domeny/lokalizacji.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q078",
@@ -1254,14 +1306,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "In VCF Operations, how is a Metric differentiated from a Property?",
-    "a": "Metrics can only be collected from ESX hosts, whereas Properties can only be collected from NSX Gateways",
+    "a": "Metrics can only be collected from ESX hosts, whereas Properties can only be collected from NSX Gateways, within the stated VMware Cloud Foundation deployment.",
     "b": "A Metric is a numeric time-series measurement collected over intervals (e.g., CPU Usage %, Memory Contention), whereas a Property is a configuration or state attribute (e.g., ESX version, IP address, Power State)",
-    "c": "Properties cannot be used in Symptom Definitions or Views",
+    "c": "Properties cannot be used in Symptom Definitions or Views, for the workload and infrastructure scope described here, and under the same stated operational constraints.",
     "d": "A Metric is a static string such as a VM's BIOS UUID, whereas a Property is a numeric time-series measurement such as CPU Ready %",
     "e": "",
     "correct": "B",
     "explanation": "W VCF Operations Metryki (Metrics) to wartości liczbowe zbierane w szeregach czasowych (np. zużycie CPU %, IOPS, opóźnienie dysku), natomiast Właściwości (Properties) to atrybuty konfiguracyjne lub stanowe obiektu (np. wersja ESX, adres IP, stan zasilania, nazwa klastra).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q080",
@@ -1271,13 +1324,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Multi Select (2)",
     "question": "An administrator is creating a custom View in VCF Operations to include in a weekly executive capacity Report. Which two presentation types are available when creating a View in VCF Operations? (Choose two.)",
     "a": "List (tabular rows of metrics and properties per object) and Trend (historical data with future capacity projection)",
-    "b": "Interactive SSH Terminal Session",
-    "c": "YAML Kubernetes Deployment Editor",
+    "b": "Interactive SSH Terminal Session, within the operational scope defined in the question.",
+    "c": "YAML Kubernetes Deployment Editor, for the environment described in this scenario.",
     "d": "Distribution (pie/bar breakdown across buckets) and Summary (aggregated totals/averages)",
-    "e": "Live Packet Capture (PCAP) stream",
+    "e": "Live Packet Capture (PCAP) stream, within the stated VMware Cloud Foundation deployment.",
     "correct": "A, D",
     "explanation": "Widoki (Views) w VCF Operations obsługują pięć typów prezentacji: List (tabela), Trend (wykres historyczny z prognozą), Distribution (rozkład słupkowy/kołowy), Summary (agregacje) oraz Text — a następnie mogą być osadzane w Dashboardach i cyklicznych Raportach (PDF/CSV).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q081",
@@ -1286,14 +1340,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An operations engineer builds a custom Dashboard in VCF Operations containing an Object List widget on the left and a Metric Chart widget on the right. When the user clicks a VM in the left widget, the right widget should automatically update to show that VM's CPU and memory charts. Which Dashboard feature enables this behavior?",
-    "a": "Super Metric Inheritance",
-    "b": "Report Scheduling",
+    "a": "Super Metric Inheritance, as the platform mechanism used for this requirement.",
+    "b": "Report Scheduling, within the stated VMware Cloud Foundation deployment.",
     "c": "Widget Interactions (configuring the Object List widget as the provider feeding the Metric Chart widget)",
-    "d": "Alert Symptom Wait Cycles",
+    "d": "Alert Symptom Wait Cycles, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "C",
     "explanation": "Mechanizm Widget Interactions pozwala powiązać widżety na dashboardzie (widget źródłowy przekazuje wybrany obiekt do widżetów docelowych), dzięki czemu kliknięcie maszyny wirtualnej na liście automatycznie odświeża wykresy wydajności dla tej właśnie maszyny.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q082",
@@ -1302,14 +1357,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VCF Operations, an administrator wants to share a read-only performance dashboard with an application owner who does NOT have an interactive VCF Operations user login. Which sharing method allows this?",
-    "a": "Sending the Primary Node root password via email",
-    "b": "Exporting the dashboard as an ESX VIB package",
+    "a": "Sending the Primary Node root password via email, for the workload and infrastructure scope described here.",
+    "b": "Exporting the dashboard as an ESX VIB package, as the supported approach proposed for this configuration.",
     "c": "Generating a Shareable URL (embedded/anonymous link with optional expiration) from the Dashboard Share menu",
     "d": "Granting the application owner the global Administrator role in VCF Identity Broker",
     "e": "",
     "correct": "C",
     "explanation": "VCF Operations pozwala udostępniać dashboardy przez grupy użytkowników (RBAC), eksport/import oraz Shareable URL (link do podglądu tylko do odczytu z opcjonalnym czasem wygaśnięcia, niewymagający logowania użytkownika).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q083",
@@ -1334,14 +1390,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Multi Select (3)",
     "question": "Which three core building blocks make up an Alert Definition in VCF Operations? (Choose three.)",
-    "a": "A vSphere Supervisor Content Library",
+    "a": "A vSphere Supervisor Content Library, as the administrative choice for the requested outcome.",
     "b": "One or more Symptom Definitions (combined with AND/OR logic)",
     "c": "A mandatory NSX Tier-0 BGP ASN",
     "d": "One or more Recommendations (which may include automated remediation Actions)",
     "e": "Base Object Type and Alert Impact/Criticality",
     "correct": "B, D, E",
     "explanation": "Definicja alertu (Alert Definition) w VCF Operations składa się z: typu obiektu i wpływu/krytyczności (Base Object Type, Impact: Health/Risk/Efficiency, Criticality), zestawu Symptomów (Symptom Definitions) oraz Rekomendacji (Recommendations, opcjonalnie z akcjami naprawczymi).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q085",
@@ -1398,14 +1455,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "What is the primary use case for VCF Automation in VMware Cloud Foundation 9.0?",
-    "a": "Providing raw syslog storage for physical network switches",
-    "b": "Performing bare-metal BIOS firmware flashing on physical servers",
-    "c": "Replacing vSAN as the hyperconverged storage layer for ESX hosts",
+    "a": "Providing raw syslog storage for physical network switches, as the platform mechanism used for this requirement.",
+    "b": "Performing bare-metal BIOS firmware flashing on physical servers, within the stated VMware Cloud Foundation deployment.",
+    "c": "Replacing vSAN as the hyperconverged storage layer for ESX hosts, as the administrative choice for the requested outcome.",
     "d": "Delivering multi-tenant self-service infrastructure and application provisioning (VMs, Kubernetes clusters, VPCs, and full-stack blueprints) with governance, policies, and extensibility",
     "e": "",
     "correct": "D",
     "explanation": "VCF Automation to warstwa konsumpcji i automatyzacji w VCF 9.0 — umożliwia tworzenie izolowanych organizacji (multi-tenancy), samoobsługowe wdrażanie VM, klastrów Kubernetes i sieci VPC, zarządzanie katalogiem usług, politykami governance oraz rozszerzalnością (extensibility).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q089",
@@ -1414,14 +1472,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VCF Automation 9.0, what is the key difference between an All Apps Organization and a VM Apps Organization?",
-    "a": "All Apps Organizations do not support RBAC or projects",
-    "b": "VM Apps Organizations are only available in public AWS clouds",
-    "c": "VM Apps Organizations can only deploy Kubernetes pods, whereas All Apps Organizations can only deploy Windows VMs",
+    "a": "All Apps Organizations do not support RBAC or projects, for the workload and infrastructure scope described here, and under the same stated operational constraints.",
+    "b": "VM Apps Organizations are only available in public AWS clouds, as the supported approach proposed for this configuration, and under the same stated operational constraints.",
+    "c": "VM Apps Organizations can only deploy Kubernetes pods, whereas All Apps Organizations can only deploy Windows VMs, within the operational scope defined in the question.",
     "d": "All Apps Organizations use the modern Kubernetes-API-driven model backed by vSphere Supervisor and NSX VPCs (supporting VMs, containers, and modern apps side-by-side), whereas VM Apps Organizations use the classic VM-centric IaaS model without requiring vSphere Supervisor",
     "e": "",
     "correct": "D",
     "explanation": "VCF Automation 9.0 wprowadza dwa modele Organizacji: All Apps (nowoczesny model oparty na API Kubernetes, vSphere Supervisor i NSX VPC — dla VM, K8s i nowoczesnych aplikacji) oraz VM Apps (klasyczny model zorientowany na maszyny wirtualne IaaS, zbliżony do Aria Automation 8.x, niewymagający vSphere Supervisor).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q090",
@@ -1462,14 +1521,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "How does a Provider Administrator allocate compute, storage, and networking capacity from a Region to a specific tenant Organization in VCF Automation 9.0?",
-    "a": "By granting tenant developers direct root SSH access to the vCenter Server",
-    "b": "By creating a static route inside the physical DNS server",
+    "a": "By granting tenant developers direct root SSH access to the vCenter Server, within the operational scope defined in the question.",
+    "b": "By creating a static route inside the physical DNS server, for the environment described in this scenario.",
     "c": "By creating an Organization Quota / Region Quota binding the Organization to the Region with defined CPU, Memory, Storage Class, and VM Class limits",
-    "d": "By cloning the VCF Automation appliance once per tenant",
+    "d": "By cloning the VCF Automation appliance once per tenant, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "C",
     "explanation": "Przydział zasobów Regionu do konkretnej Organizacji odbywa się poprzez konfigurację Region Quota / Organization Quota, określającej limity CPU, pamięci, dopuszczone klasy storage (Storage Classes) i klasy VM, które organizacja może dalej rozdzielać na swoje Projekty i Namespace'y.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q093",
@@ -1479,13 +1539,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Multi Select (2)",
     "question": "When configuring Provider Networking in VCF Automation 9.0 so that tenant Organizations can consume automated VPCs with external connectivity, which two constructs must the Provider Administrator configure? (Choose two.)",
     "a": "A Provider Gateway connected to an NSX Tier-0 Gateway for North-South routing",
-    "b": "A vSAN File Services SMB share",
-    "c": "Individual VM guest OS `/etc/hosts` files",
+    "b": "A vSAN File Services SMB share, as the administrative choice for the requested outcome.",
+    "c": "Individual VM guest OS `/etc/hosts` files, for the workload and infrastructure scope described here.",
     "d": "External IP Blocks (and/or Private IP Blocks) defining routable address pools allocated to tenant VPCs",
-    "e": "Local ESX host firewall rules on port 22",
+    "e": "Local ESX host firewall rules on port 22, within the operational scope defined in the question.",
     "correct": "A, D",
     "explanation": "Konfiguracja Provider Networking w VCF Automation obejmuje zdefiniowanie Provider Gateway (powiązanego z NSX Tier-0 Gateway dla ruchu North-South) oraz pul adresowych IP Blocks (External/Private IP Blocks), z których automatycznie przydzielane są podsieci i adresy NAT dla VPC tenantów.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q094",
@@ -1495,13 +1556,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "Why does a Provider Administrator configure a Provider Content Library in VCF Automation 9.0?",
     "a": "To centrally curate and publish standardized, security-hardened VM images (OVF/OVA) and Kubernetes/VKS images so tenant Organizations can consume them in self-service deployments",
-    "b": "To manage physical server rack power distribution units (PDUs)",
-    "c": "To store VCF Operations performance metric time-series databases",
-    "d": "To replace NSX Distributed Firewall rule tables",
+    "b": "To manage physical server rack power distribution units (PDUs), within the operational scope defined in the question.",
+    "c": "To store VCF Operations performance metric time-series databases, for the environment described in this scenario.",
+    "d": "To replace NSX Distributed Firewall rule tables, as the platform mechanism used for this requirement.",
     "e": "",
     "correct": "A",
     "explanation": "Provider Content Library w VCF Automation pozwala dostawcy centralnie utrzymywać i udostępniać zatwierdzone, utwardzone obrazy VM (OVF/OVA) oraz obrazy klastrów Kubernetes dla jednej lub wielu Organizacji w ramach samoobsługi.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q095",
@@ -1510,14 +1572,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "Which two governance policy types can be configured in VCF Automation to control cost, lifecycle duration, and change approval for self-service blueprint deployments? (Choose two.)",
-    "a": "Physical Switch Spanning Tree Root Bridge Policies",
-    "b": "ESX Host PCIe Passthrough Policies",
-    "c": "Lease Policies (automatically defining maximum deployment lifetimes and expiration/destruction schedules)",
-    "d": "vSAN Erasure Coding Stripe Width Policies",
+    "a": "Physical Switch Spanning Tree Root Bridge Policies, as the platform mechanism used for this requirement.",
+    "b": "ESX Host PCIe Passthrough Policies, within the stated VMware Cloud Foundation deployment.",
+    "c": "Lease Policies (automatically defining maximum deployment lifetimes and expiration/destruction schedules), as the administrative choice for the requested outcome.",
+    "d": "vSAN Erasure Coding Stripe Width Policies, for the workload and infrastructure scope described here.",
     "e": "Approval Policies (requiring manager or security sign-off when criteria such as high CPU count or production tier are matched)",
     "correct": "C, E",
     "explanation": "Polityki governance w VCF Automation obejmują m.in. Approval Policies (wymaganie akceptacji przed wdrożeniem lub akcją Day-2), Lease Policies (automatyczny czas życia wdrożeń zapobiegający rozrostowi VM), Deployment Limit Policies, Day-2 Action Policies oraz Content Sharing Policies.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q096",
@@ -1527,13 +1590,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "An Organization Administrator wants to ensure that when a developer requests a VM deployment with more than 8 vCPUs from the Service Catalog, the request pauses until a FinOps team lead approves it. Which policy should be configured?",
     "a": "An Approval Policy scoped to the Project/Organization with a criterion matching `vCPU > 8` and the FinOps lead assigned as approver",
-    "b": "A Lease Policy with a 1-day maximum duration",
-    "c": "A Day-2 Action Policy blocking VM power-off operations",
-    "d": "A Content Sharing Policy hiding all blueprints",
+    "b": "A Lease Policy with a 1-day maximum duration, as the supported approach proposed for this configuration.",
+    "c": "A Day-2 Action Policy blocking VM power-off operations, within the operational scope defined in the question.",
+    "d": "A Content Sharing Policy hiding all blueprints, for the environment described in this scenario.",
     "e": "",
     "correct": "A",
     "explanation": "Approval Policy z odpowiednim kryterium (np. liczba vCPU > 8 lub koszt przekraczający próg) wstrzymuje proces provisioningowy do czasu zatwierdzenia żądania przez wskazanego akceptującego (np. FinOps lead).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q097",
@@ -1542,14 +1606,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "What are the supported production vs. non-production deployment topologies for VCF Automation in VCF 9.0?",
-    "a": "2-node Active-Passive cluster without a load balancer for all environments",
-    "b": "Installed directly on every ESX host as a VIB module",
-    "c": "SaaS-only hosted exclusively in Broadcom data centers with no on-premises appliance",
+    "a": "2-node Active-Passive cluster without a load balancer for all environments, for the environment described in this scenario.",
+    "b": "Installed directly on every ESX host as a VIB module, as the platform mechanism used for this requirement.",
+    "c": "SaaS-only hosted exclusively in Broadcom data centers with no on-premises appliance, within the stated VMware Cloud Foundation deployment.",
     "d": "Single-node appliance for lab/Simple deployments, and a 3-node High Availability (HA) cluster behind a load balancer for production deployments",
     "e": "",
     "correct": "D",
     "explanation": "VCF Automation wdrażany jest jako pojedynczy węzeł (Simple / lab) albo jako 3-węzłowy klaster High Availability (HA) dla środowisk produkcyjnych, zarządzany i skalowany przez VCF Operations Fleet Management.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q098",
@@ -1558,14 +1623,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An enterprise requires that every newly provisioned VM from VCF Automation automatically triggers a custom Python script or Orchestrator workflow to register the VM in an external CMDB (ServiceNow) and reserve a custom hostname before the VM is created. Which VCF Automation capability enables this?",
-    "a": "vSphere Proactive HA",
-    "b": "VCF Operations Compliance Benchmarks",
-    "c": "vSAN Space Efficiency Policies",
+    "a": "vSphere Proactive HA, as the administrative choice for the requested outcome.",
+    "b": "VCF Operations Compliance Benchmarks, for the workload and infrastructure scope described here.",
+    "c": "vSAN Space Efficiency Policies, as the supported approach proposed for this configuration.",
     "d": "Extensibility Event Subscriptions bound to Event Broker topics (executing VCF Automation Orchestrator workflows or ABX actions)",
     "e": "",
     "correct": "D",
     "explanation": "Moduł Extensibility (Event Broker + Subscriptions) pozwala podpinać akcje ABX (np. Python/Node.js/PowerShell) lub workflow VCF Automation Orchestrator do zdarzeń cyklu życia (Event Topics, np. `compute.allocation.pre`, `compute.provision.post`), integrując VCF z zewnętrznymi systemami jak CMDB, IPAM czy ITSM.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q099",
@@ -1575,13 +1641,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "When creating an Extensibility Event Subscription in VCF Automation that modifies a VM's hostname dynamically BEFORE provisioning proceeds, which subscription execution mode must be enabled?",
     "a": "Blocking execution (so provisioning waits for the workflow/action to finish and return the modified properties before continuing)",
-    "b": "Non-blocking fire-and-forget execution",
-    "c": "Read-only audit mode",
-    "d": "Deferred weekly batch mode",
+    "b": "Non-blocking fire-and-forget execution, for the environment described in this scenario.",
+    "c": "Read-only audit mode, as the platform mechanism used for this requirement.",
+    "d": "Deferred weekly batch mode, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "A",
     "explanation": "Tryb Blocking wstrzymuje dalsze przetwarzanie wdrożenia do momentu zakończenia akcji/workflow i pozwala zwrócić zmodyfikowane właściwości (np. wygenerowany hostname z zewnętrznego systemu lub adres IP) z powrotem do silnika provisioningowego.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q100",
@@ -1590,14 +1657,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "Within a VCF Automation Organization, what is the role of a Project?",
-    "a": "It defines the global VCF Fleet licensing contract with Broadcom",
-    "b": "It serves solely as a backup repository for SDDC Manager configuration files",
+    "a": "It defines the global VCF Fleet licensing contract with Broadcom, within the stated VMware Cloud Foundation deployment.",
+    "b": "It serves solely as a backup repository for SDDC Manager configuration files, as the administrative choice for the requested outcome.",
     "c": "It maps users/groups (developers and operators) to allocated Regions/Zones, blueprints, resource limits, and deployments as a logical isolation unit inside the Organization",
-    "d": "It replaces the physical ESX cluster in vCenter",
+    "d": "It replaces the physical ESX cluster in vCenter, as the supported approach proposed for this configuration.",
     "e": "",
     "correct": "C",
     "explanation": "Wewnątrz Organizacji w VCF Automation Project jest logiczną jednostką grupującą użytkowników/zespoły z przypisanymi zasobami (Region/Namespace/Zone), szablonami (Blueprints), politykami i wdrożeniami — zapewniając przejrzystą izolację i rozliczanie między zespołami.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q101",
@@ -1606,14 +1674,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "A CFO notices unpredictable monthly public cloud bills caused by high data egress fees and idle over-provisioned cloud instances. How does adopting a VCF 9.0 Modern Private Cloud help address this financial challenge?",
-    "a": "By eliminating physical data center power and cooling expenses completely",
+    "a": "By eliminating physical data center power and cooling expenses completely, as the supported approach proposed for this configuration.",
     "b": "By delivering predictable on-premises infrastructure costs paired with built-in FinOps visibility, capacity rightsizing, and chargeback/showback through VCF Operations",
-    "c": "By forcing all workloads to run without virtualization directly on bare metal",
-    "d": "By migrating all production databases to free public cloud tiers",
+    "c": "By forcing all workloads to run without virtualization directly on bare metal, for the environment described in this scenario.",
+    "d": "By migrating all production databases to free public cloud tiers, as the platform mechanism used for this requirement.",
     "e": "",
     "correct": "B",
     "explanation": "Nowoczesna chmura prywatna oparta na VCF 9.0 zapewnia przewidywalność kosztów (brak nieprzewidywalnych opłat egress) oraz wbudowane mechanizmy FinOps w VCF Operations (analiza kosztów, showback/chargeback, rightsizing i odzyskiwanie zasobów).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q102",
@@ -1626,10 +1695,11 @@ window.VCF_QUESTION_BANK = [
     "b": "Strict data sovereignty and security controls keeping proprietary training data inside corporate-controlled data centers",
     "c": "Requirement to manage AI workloads exclusively through standalone legacy ESXi Host Clients",
     "d": "Automatic public internet exposure of all internal model weights by default",
-    "e": "Elimination of the need for any network segmentation or firewalling",
+    "e": "Elimination of the need for any network segmentation or firewalling, as the supported approach proposed for this configuration.",
     "correct": "A, B",
     "explanation": "VCF 9.0 doskonale wspiera scenariusze Private AI: gwarantuje pełną suwerenność i ochronę poufnych danych w lokalnym centrum danych oraz spójne zarządzanie akcelerowanymi GPU maszynami wirtualnymi i klastrami Kubernetes (VKS).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q103",
@@ -1638,14 +1708,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "Why does the Modern Private Cloud vision emphasize a Platform Engineering approach over traditional ticket-driven IT operations?",
-    "a": "To require every developer to manually cable physical Top-of-Rack switches",
-    "b": "To remove all governance, quotas, and approval controls from infrastructure provisioning",
-    "c": "To eliminate the need for centralized monitoring and log aggregation",
+    "a": "To require every developer to manually cable physical Top-of-Rack switches, for the workload and infrastructure scope described here.",
+    "b": "To remove all governance, quotas, and approval controls from infrastructure provisioning, as the supported approach proposed for this configuration.",
+    "c": "To eliminate the need for centralized monitoring and log aggregation, within the operational scope defined in the question.",
     "d": "To provide developers with standardized, policy-compliant self-service catalogs and APIs (IaC/Kubernetes) that accelerate delivery while maintaining central guardrails",
     "e": "",
     "correct": "D",
     "explanation": "Podejście Platform Engineering w VCF zastępuje wolny model oparty na ręcznych ticketach samoobsługowym katalogiem i API (Kubernetes/IaC), w których zespoły aplikacyjne działają szybko w ramach centralnych polityk i limitów (guardrails).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q104",
@@ -1654,14 +1725,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "A global retail company operates a primary headquarters data center, a secondary disaster recovery site, and regional edge locations. Which VCF 9.0 architectural benefit directly simplifies managing all of these environments consistently?",
-    "a": "Deploying completely different hypervisor vendors at each site without shared tooling",
+    "a": "Deploying completely different hypervisor vendors at each site without shared tooling, for the environment described in this scenario.",
     "b": "Running a single stretched Layer 2 VLAN across all global continents without routing",
     "c": "Centralized Fleet Management in VCF Operations providing unified visibility, SSO, licensing, and lifecycle governance across multiple VCF Instances",
-    "d": "Requiring manual USB-drive patching at every regional site",
+    "d": "Requiring manual USB-drive patching at every regional site, as the administrative choice for the requested outcome.",
     "e": "",
     "correct": "C",
     "explanation": "VCF 9.0 wprowadza scentralizowane Fleet Management w VCF Operations, co pozwala utrzymać spójny model operacyjny, jedno logowanie (SSO), scentralizowane licencjonowanie oraz ujednolicone zarządzanie cyklem życia w wielu instancjach i lokalizacjach.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q105",
@@ -1674,10 +1746,11 @@ window.VCF_QUESTION_BANK = [
     "b": "Complex manual interoperability matrix checking between vSphere, vSAN, NSX, Operations, and Automation versions during upgrades",
     "c": "Physical fiber optic cable attenuation over 100 km WAN links",
     "d": "The need to purchase physical server racks and power supplies",
-    "e": "Application-level SQL query syntax errors written by developers",
+    "e": "Application-level SQL query syntax errors written by developers, for the environment described in this scenario.",
     "correct": "A, B",
     "explanation": "VCF eliminuje żmudne ręczne sprawdzanie macierzy zgodności (dzięki zwalidowanemu Bill of Materials i zautomatyzowanemu LCM) oraz likwiduje rozproszone zarządzanie tożsamościami, certyfikatami, hasłami i zgodnością.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q106",
@@ -1686,14 +1759,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "Which statement best describes the concept of 'Cloud Operating Model' in VMware Cloud Foundation?",
-    "a": "Outsourcing all administrative permissions to external public cloud vendors",
+    "a": "Outsourcing all administrative permissions to external public cloud vendors, within the operational scope defined in the question.",
     "b": "Treating infrastructure strictly as static hardware silos updated once every five years",
     "c": "Disabling multi-tenancy so all business units share one flat network and resource pool",
     "d": "Operating private infrastructure with standardized automation, self-service consumption, proactive observability, and continuous full-stack lifecycle management",
     "e": "",
     "correct": "D",
     "explanation": "Cloud Operating Model w VCF oznacza zarządzanie infrastrukturą prywatną z wykorzystaniem automatyzacji, samoobsługi (self-service), proaktywnego monitorowania (observability) oraz ciągłego, zautomatyzowanego cyklu życia całego stosu.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q107",
@@ -1702,14 +1776,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VMware Cloud Foundation 9.0, how does Memory Tiering over NVMe increase VM consolidation density on ESX hosts?",
-    "a": "It replaces all physical DRAM DIMMs completely with NVMe SSDs so hosts boot without RAM",
-    "b": "It compresses VM virtual disks inside vCenter Server memory",
-    "c": "It pools GPU VRAM across separate ESX hosts over 1 GbE management links",
+    "a": "It replaces all physical DRAM DIMMs completely with NVMe SSDs so hosts boot without RAM, within the stated VMware Cloud Foundation deployment.",
+    "b": "It compresses VM virtual disks inside vCenter Server memory, as the administrative choice for the requested outcome, and under the same stated operational constraints.",
+    "c": "It pools GPU VRAM across separate ESX hosts over 1 GbE management links, for the workload and infrastructure scope described here.",
     "d": "It uses certified local NVMe devices as a secondary memory tier (Tier 1) behind physical DRAM (Tier 0), keeping active 'hot' pages in DRAM while transparently moving 'cold' pages to NVMe",
     "e": "",
     "correct": "D",
     "explanation": "Memory Tiering over NVMe w VCF 9.0 wykorzystuje certyfikowane lokalne dyski NVMe jako drugą warstwę pamięci (Tier 1) za pamięcią DRAM (Tier 0): jądro ESX trzyma aktywne ('gorące') strony w DRAM, a rzadko używane ('zimne') przenosi na NVMe, zwiększając pojemność i obniżając koszt DRAM.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q108",
@@ -1719,13 +1794,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Multi Select (2)",
     "question": "An administrator is evaluating Memory Tiering over NVMe in a VCF 9.0 cluster. Which two operational considerations or constraints must be accounted for? (Choose two.)",
     "a": "The same NVMe drive used for Memory Tiering can simultaneously participate in a vSAN ESA storage pool",
-    "b": "The local NVMe device must meet supported high-endurance and performance device class requirements",
+    "b": "The local NVMe device must meet supported high-endurance and performance device class requirements, within the operational scope defined in the question.",
     "c": "Memory Tiering is generally not recommended for extreme low-latency workloads or confidential-computing VMs using hardware memory encryption (such as SEV/TDX)",
-    "d": "Memory Tiering requires disabling vSphere vMotion across the entire cluster",
-    "e": "Memory Tiering requires an external Fibre Channel array",
+    "d": "Memory Tiering requires disabling vSphere vMotion across the entire cluster, as the platform mechanism used for this requirement.",
+    "e": "Memory Tiering requires an external Fibre Channel array, within the stated VMware Cloud Foundation deployment.",
     "correct": "B, C",
     "explanation": "Memory Tiering over NVMe wymaga dedykowanych, certyfikowanych dysków NVMe o odpowiedniej klasie wytrzymałości i wydajności (nie współdzielonych z vSAN) i nie jest zalecany dla obciążeń skrajnie wrażliwych na opóźnienia ani VM z szyfrowaniem sprzętowym pamięci (SEV/TDX).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q109",
@@ -1785,11 +1861,12 @@ window.VCF_QUESTION_BANK = [
     "a": "By checking whether the host still responds to SSH connections on port 22",
     "b": "By polling the guest OS Windows Event Log inside every VM",
     "c": "By using Datastore Heartbeating on shared datastores (and/or vSAN network heartbeats) alongside management network heartbeats",
-    "d": "By querying the physical switch Spanning Tree protocol table",
+    "d": "By querying the physical switch Spanning Tree protocol table, within the operational scope defined in the question.",
     "e": "",
     "correct": "C",
     "explanation": "vSphere HA łączy heartbeat po sieci zarządzającej z mechanizmem Datastore Heartbeating na współdzielonych datastore'ach — jeśli główny węzeł HA (Primary) traci heartbeat sieciowy, ale nadal widzi aktywny heartbeat dyskowy hosta, rozpoznaje izolację/partycję sieciową zamiast pełnej awarii hosta.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q113",
@@ -1848,12 +1925,13 @@ window.VCF_QUESTION_BANK = [
     "question": "Which two statements accurately compare vSphere VM Encryption and vSAN Data-at-Rest Encryption? (Choose two.)",
     "a": "vSAN Data-at-Rest Encryption encrypts all data at the vSAN datastore/cluster level and operates seamlessly with vSAN space efficiency (compression/deduplication)",
     "b": "VM Encryption encrypts individual VMs and their VMDKs via Storage Policy-Based Management (SPBM) regardless of the underlying datastore type (VMFS, NFS, vSAN, vVols)",
-    "c": "VM Encryption does not require any Key Provider in vCenter",
-    "d": "vSAN Data-at-Rest Encryption encrypts only powered-off VMs",
+    "c": "VM Encryption does not require any Key Provider in vCenter, as the administrative choice for the requested outcome.",
+    "d": "vSAN Data-at-Rest Encryption encrypts only powered-off VMs, for the workload and infrastructure scope described here.",
     "e": "Both VM Encryption and vSAN Encryption must always be enabled simultaneously on the same VM to achieve FIPS compliance",
     "correct": "A, B",
     "explanation": "VM Encryption działa per-VM przez polityki SPBM niezależnie od typu storage (VMFS/NFS/vSAN), natomiast vSAN Data-at-Rest Encryption szyfruje cały datastore vSAN na poziomie klastra po kompresji/deduplikacji (w OSA) lub optymalnie w stosie ESA. Nie należy podwójnie szyfrować tych samych danych bez powodu.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q117",
@@ -1911,13 +1989,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Multi Select (2)",
     "question": "Which two capacity reservation mechanisms in vSAN protect cluster stability during host failures, rebalances, and maintenance operations? (Choose two.)",
     "a": "Operations Reserve (reserves slack space for transient vSAN operations such as snapshots, resyncs, and rebalancing)",
-    "b": "vSphere Swapfile Mirroring Reserve",
+    "b": "vSphere Swapfile Mirroring Reserve, for the environment described in this scenario.",
     "c": "Host Rebuild Reserve (reserves equivalent capacity of one host to allow rebuilding objects after a host failure)",
-    "d": "NSX GENEVE Encapsulation Buffer Reserve",
-    "e": "Guest OS Pagefile Deduplication Reserve",
+    "d": "NSX GENEVE Encapsulation Buffer Reserve, within the stated VMware Cloud Foundation deployment.",
+    "e": "Guest OS Pagefile Deduplication Reserve, as the administrative choice for the requested outcome.",
     "correct": "A, C",
     "explanation": "vSAN oferuje dwie kluczowe rezerwy pojemności (Capacity Reserve): Host Rebuild Reserve (rezerwacja miejsca na odbudowę danych po awarii jednego hosta) oraz Operations Reserve (slack space na operacje wewnętrzne, rebalans, snapshoty i resynchronizacje).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q121",
@@ -1974,14 +2053,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "Why is vSphere Storage DRS (Datastore Clusters) NOT used on a vSAN datastore?",
-    "a": "Because vSAN does not support Storage vMotion under any circumstances",
+    "a": "Because vSAN does not support Storage vMotion under any circumstances, for the workload and infrastructure scope described here, and under the same stated operational constraints.",
     "b": "Because vSAN presents a single unified cluster-wide datastore with built-in policy-driven placement and automatic rebalancing, whereas Storage DRS balances VMs across multiple separate external datastores (such as VMFS LUNs or NFS exports)",
-    "c": "Because Storage DRS is only licensed for Windows Hyper-V hosts",
-    "d": "Because vSAN requires every VM to use thick-provisioned eager-zeroed disks",
+    "c": "Because Storage DRS is only licensed for Windows Hyper-V hosts, within the operational scope defined in the question, and under the same stated operational constraints.",
+    "d": "Because vSAN requires every VM to use thick-provisioned eager-zeroed disks, for the environment described in this scenario, and under the same stated operational constraints.",
     "e": "",
     "correct": "B",
     "explanation": "Storage DRS służy do równoważenia pojemności i I/O pomiędzy wieloma osobnymi datastore'ami (np. LUN-ami VMFS lub zasobami NFS w Datastore Cluster). vSAN udostępnia jeden wspólny datastore klastra z własnym mechanizmem równoważenia i polityk SPBM.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q125",
@@ -2006,14 +2086,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Zaawansowany",
     "qtype": "Single Choice",
     "question": "In a vSAN Stretched Cluster with Site A (Preferred), Site B (Secondary), and a Witness in Site C, a VM is assigned a policy with Site Disaster Tolerance = Dual site mirroring and Failures to Tolerate (Secondary level) = 1 (RAID-1). What does this policy guarantee?",
-    "a": "The VM is stored exclusively on Site A with no cross-site copy",
-    "b": "The VM stores its primary data blocks on the Witness Host",
+    "a": "The VM is stored exclusively on Site A with no cross-site copy, as the administrative choice for the requested outcome.",
+    "b": "The VM stores its primary data blocks on the Witness Host, for the workload and infrastructure scope described here.",
     "c": "The VM survives a full site failure AND can also tolerate a local host failure within each site without losing local site resiliency",
-    "d": "The VM requires no Witness Host for quorum",
+    "d": "The VM requires no Witness Host for quorum, within the operational scope defined in the question.",
     "e": "",
     "correct": "C",
     "explanation": "Połączenie Site Disaster Tolerance = Dual site mirroring (PFTT=1) oraz lokalnej ochrony Secondary level FTT=1 (SFTT=1) zapewnia podwójną ochronę: VM przetrwa zarówno awarię całej lokalizacji (Site A lub B), jak i awarię pojedynczego hosta wewnątrz działającej lokalizacji.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q127",
@@ -2022,14 +2103,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "What is the purpose of an NSX Transport Zone in a VMware Cloud Foundation networking fabric?",
-    "a": "It controls vCenter Single Sign-On password complexity",
-    "b": "It assigns vSAN storage policies to virtual machines",
+    "a": "It controls vCenter Single Sign-On password complexity, within the operational scope defined in the question.",
+    "b": "It assigns vSAN storage policies to virtual machines, for the environment described in this scenario.",
     "c": "It defines the span of Transport Nodes (ESX hosts and NSX Edge nodes) that can participate in specific Overlay or VLAN-backed NSX Segments",
-    "d": "It replaces DNS name resolution for all management appliances",
+    "d": "It replaces DNS name resolution for all management appliances, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "C",
     "explanation": "Transport Zone (typu Overlay lub VLAN) określa zasięg węzłów transportowych (hosty ESX i węzły NSX Edge), które mają dostęp do danych segmentów NSX — np. hosty i Edge należą do Overlay TZ dla sieci wirtualnych, a Edge dodatkowo do VLAN TZ dla uplinków Tier-0.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q128",
@@ -2070,14 +2152,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (3)",
     "question": "When creating subnets inside an NSX Virtual Private Cloud (VPC) in VCF 9.0, which three subnet access modes define how workloads in that subnet communicate externally and internally? (Choose three.)",
-    "a": "Unencrypted Promiscuous Bridge",
+    "a": "Unencrypted Promiscuous Bridge, as the platform mechanism used for this requirement.",
     "b": "Private (uses Private IP Blocks with automatic SNAT for outbound connectivity through the VPC/Transit Gateway)",
     "c": "Public (routable externally using External IP Blocks without mandatory SNAT)",
-    "d": "Direct Fibre Channel Fabric",
+    "d": "Direct Fibre Channel Fabric, for the workload and infrastructure scope described here.",
     "e": "Isolated (no default external routing outside the VPC; traffic stays strictly local/internal)",
     "correct": "B, C, E",
     "explanation": "Podsieci w NSX VPC (VCF 9.0) wspierają trzy kluczowe tryby dostępu: Public (adresacja rutowalna z puli zewnętrznej), Private (adresacja prywatna z dostępem na zewnątrz przez NAT lub w obrębie Transit Gateway) oraz Isolated (całkowicie odizolowana podsieć bez routingu zewnętrznego).\n-----------------COPILOT odpowiedz------------\nTo pytanie ma wadliwie zdefiniowane odpowiedzi. Oficjalne tryby Access Mode dla subnetu VPC to Private VPC, Private Transit Gateway oraz Public; przy VLAN Extension dostępny jest również L2 Only. Wśród podanych wariantów C (Public) jest dokładny, natomiast B łączy pojęcia i błędnie sugeruje automatyczny SNAT jako cechę samego trybu, a E „Isolated” nie jest oficjalnym Access Mode. Nie traktowałbym B, C, E jako poprawnego klucza egzaminacyjnego bez zastrzeżenia. Poprawna odpowiedź merytoryczna: Private VPC + Private Transit Gateway + Public.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q131",
@@ -2119,13 +2202,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "In VCF 9.0, how does NSX integrate with virtual switches on ESX Transport Nodes?",
     "a": "NSX eliminates all virtual switches and connects VMs directly to physical switch ports via SR-IOV only",
-    "b": "NSX requires vSphere Standard Switches on every host",
-    "c": "NSX requires replacing vSphere Distributed Switches with legacy standalone N-VDS switches on all ESX hosts",
+    "b": "NSX requires vSphere Standard Switches on every host, for the workload and infrastructure scope described here.",
+    "c": "NSX requires replacing vSphere Distributed Switches with legacy standalone N-VDS switches on all ESX hosts, as the supported approach proposed for this configuration.",
     "d": "NSX runs natively on the vSphere Distributed Switch (Converged VDS), allowing both standard vSphere vmkernel/VLAN port groups and NSX Overlay Segments on the same VDS",
     "e": "",
     "correct": "D",
     "explanation": "W VCF 9.0 NSX działa natywnie na vSphere Distributed Switch (VDS) (architektura Converged VDS — N-VDS na hostach ESX został wycofany), dzięki czemu ruch vmkernel (Management/vMotion/vSAN) i segmenty NSX Overlay współistnieją na tym samym VDS.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q134",
@@ -2151,13 +2235,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "Why should the vCenter Server management port group on a vSphere Distributed Switch (VDS) typically use Ephemeral port binding rather than Static binding?",
     "a": "Ephemeral port binding allows modifying or reattaching the vCenter Server VM network directly via the ESX Host Client even if vCenter Server itself is powered off or unreachable",
-    "b": "Ephemeral port binding automatically enables NSX Distributed Firewall",
-    "c": "Ephemeral port binding doubles the network throughput of 25 GbE NICs",
-    "d": "Static port binding does not support VLAN tagging",
+    "b": "Ephemeral port binding automatically enables NSX Distributed Firewall, as the administrative choice for the requested outcome, and under the same stated operational constraints.",
+    "c": "Ephemeral port binding doubles the network throughput of 25 GbE NICs, for the workload and infrastructure scope described here.",
+    "d": "Static port binding does not support VLAN tagging, as the supported approach proposed for this configuration, and under the same stated operational constraints.",
     "e": "",
     "correct": "A",
     "explanation": "Port grupy z Ephemeral binding tworzą port w momencie uruchomienia VM bezpośrednio przez hosta ESX (bez udziału vCenter), co jest kluczowe w sytuacjach awaryjnych/odzyskiwania dla samej maszyny vCenter Server, gdy vCenter nie działa.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q136",
@@ -2167,13 +2252,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "Which command-line workflow using the vSphere Plugin for kubectl allows a developer to authenticate directly to a vSphere Supervisor and retrieve a kubeconfig context for a target VKS cluster?",
     "a": "kubectl vsphere login --server=<supervisor-ip> --vsphere-username=<user> --tanzu-kubernetes-cluster-name=<cluster>",
-    "b": "ssh root@esx-host --get-kubeconfig",
-    "c": "esxcli k8s auth login",
-    "d": "nsxcli get kubeconfig",
+    "b": "ssh root@esx-host --get-kubeconfig, within the operational scope defined in the question.",
+    "c": "esxcli k8s auth login, for the environment described in this scenario.",
+    "d": "nsxcli get kubeconfig, as the platform mechanism used for this requirement.",
     "e": "",
     "correct": "A",
     "explanation": "Przy bezpośrednim dostępie przez wtyczkę vSphere Plugin for kubectl stosuje się polecenie `kubectl vsphere login`, które uwierzytelnia użytkownika w vSphere Supervisor i pobiera kontekst kubeconfig. W VCF 9.0 Broadcom udostępnia i promuje również zunifikowane narzędzie VCF CLI (`vcf context login` / `vcf context use`), które zarządza kontekstami zarówno dla Supervisor/VKS, jak i VCF Automation.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q137",
@@ -2198,14 +2284,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "Before a developer can provision a VM using the vSphere Supervisor VM Service inside a vSphere Namespace, which two resources must the vSphere Administrator associate with that Namespace? (Choose two.)",
-    "a": "A dedicated physical Top-of-Rack switch per Namespace",
-    "b": "A legacy vSphere Update Manager ISO baseline",
-    "c": "An ESX root SSH private key mounted as a Kubernetes Secret",
+    "a": "A dedicated physical Top-of-Rack switch per Namespace, for the workload and infrastructure scope described here.",
+    "b": "A legacy vSphere Update Manager ISO baseline, as the supported approach proposed for this configuration.",
+    "c": "An ESX root SSH private key mounted as a Kubernetes Secret, within the operational scope defined in the question.",
     "d": "At least one VM Class (defining CPU, memory, and reservation sizing templates)",
     "e": "A Content Library containing compatible OVF/OVA VM images (exposed as VirtualMachineImage objects) and at least one Storage Policy",
     "correct": "D, E",
     "explanation": "Aby VM Service mógł wdrażać maszyny wirtualne w danym vSphere Namespace, administrator musi przypisać do tej przestrzeni nazw co najmniej jedną klasę VM (VM Class), politykę dyskową (Storage Policy) oraz Content Library z obrazami VM.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q139",
@@ -2214,14 +2301,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "What is a vSphere Kubernetes Release (VKR) in the context of VKS administration?",
-    "a": "A backup archive of the vCenter PostgreSQL database",
-    "b": "A hardware compatibility list for physical NVMe SSDs",
-    "c": "A license key file strictly for NSX Distributed Firewall",
+    "a": "A backup archive of the vCenter PostgreSQL database, for the environment described in this scenario.",
+    "b": "A hardware compatibility list for physical NVMe SSDs, as the platform mechanism used for this requirement.",
+    "c": "A license key file strictly for NSX Distributed Firewall, within the stated VMware Cloud Foundation deployment.",
     "d": "A VMware-validated, signed distribution of upstream Kubernetes (OS image + Kubernetes binaries + core components) distributed via Content Library for deploying and upgrading VKS clusters",
     "e": "",
     "correct": "D",
     "explanation": "vSphere Kubernetes Release (VKR) to zwalidowana i podpisana przez VMware/Broadcom dystrybucja Kubernetes (obraz węzła Photon/Ubuntu + binaria K8s), synchronizowana przez Content Library, na bazie której wdraża się i aktualizuje klastry VKS.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q140",
@@ -2230,14 +2318,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "A platform engineer updates the Kubernetes version field in a VKS Cluster YAML manifest to a newer available VKR and applies it with `kubectl apply`. How does VKS perform the cluster upgrade?",
-    "a": "It forces an immediate reboot of all physical ESX hosts in the cluster",
-    "b": "It deletes all worker nodes simultaneously, causing full application downtime before recreating them",
-    "c": "It requires manually running `apt upgrade` over SSH on every Kubernetes node",
+    "a": "It forces an immediate reboot of all physical ESX hosts in the cluster, as the administrative choice for the requested outcome.",
+    "b": "It deletes all worker nodes simultaneously, causing full application downtime before recreating them, for the workload and infrastructure scope described here.",
+    "c": "It requires manually running `apt upgrade` over SSH on every Kubernetes node, as the supported approach proposed for this configuration.",
     "d": "It performs an automated, declarative rolling upgrade—spinning up new nodes on the target VKR, draining workloads safely, and replacing old control plane and worker nodes incrementally",
     "e": "",
     "correct": "D",
     "explanation": "VKS (oparty na Cluster API) wykonuje deklaratywny rolling upgrade: tworzy nowe węzły z docelową wersją VKR, bezpiecznie drenuje pody ze starych węzłów (z poszanowaniem PodDisruptionBudgets) i kolejno podmienia węzły Control Plane oraz Worker bez przestoju aplikacji.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q141",
@@ -2247,13 +2336,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "A developer configures a Kubernetes Service of `type: LoadBalancer` inside a VKS cluster deployed on a VCF 9.0 Workload Domain with NSX VPC networking. How is the external Virtual IP (VIP) provisioned for that Service?",
     "a": "The developer must manually submit a firewall ticket to allocate a static IP on a physical hardware router",
-    "b": "The Service remains permanently in Pending state unless vSAN File Services is enabled",
-    "c": "vCenter Server assigns its own management IP address to the Kubernetes pod",
+    "b": "The Service remains permanently in Pending state unless vSAN File Services is enabled, for the environment described in this scenario.",
+    "c": "vCenter Server assigns its own management IP address to the Kubernetes pod, as the platform mechanism used for this requirement.",
     "d": "The Supervisor/NSX Cloud Provider integration automatically allocates an IP from the configured Ingress/External IP pool and programs the load balancer virtual server dynamically",
     "e": "",
     "correct": "D",
     "explanation": "Integracja Cloud Provider w vSphere Supervisor z NSX VPC (lub zewnętrznym Load Balancerem jak Avi) automatycznie przydziela adres VIP z puli zewnętrznej/Ingress i konfiguruje usługę load balancingu dla każdego obiektu Kubernetes `Service` typu `LoadBalancer`.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q142",
@@ -2278,14 +2368,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VCF 9.0, what is the Local Consumption Interface (LCI) provided by vSphere Supervisor?",
-    "a": "A legacy Flash-based vSphere 6.0 web client",
+    "a": "A legacy Flash-based vSphere 6.0 web client, as the supported approach proposed for this configuration, and under the same stated operational constraints.",
     "b": "A built-in self-service web UI and API portal on the Supervisor allowing developers and platform engineers to consume VKS clusters, VMs, and storage without requiring full VCF Automation",
-    "c": "A local IPMI serial console used to configure server BIOS RAID arrays",
-    "d": "An offline utility for formatting USB boot devices",
+    "c": "A local IPMI serial console used to configure server BIOS RAID arrays, for the environment described in this scenario.",
+    "d": "An offline utility for formatting USB boot devices, as the platform mechanism used for this requirement, and under the same stated operational constraints.",
     "e": "",
     "correct": "B",
     "explanation": "Local Consumption Interface (LCI) to lekki, natywny interfejs samoobsługowy wbudowany bezpośrednio w vSphere Supervisor, umożliwiający szybkie wdrażanie klastrów VKS, VM (przez VM Service) i zarządzanie przestrzeniami nazw nawet bez użycia pełnej warstwy VCF Automation.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q144",
@@ -2294,14 +2385,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator needs to configure a Three-Zone vSphere Supervisor across three separate vSphere clusters (Cluster-A, Cluster-B, Cluster-C). What vSphere inventory construct must be created and mapped to each cluster before activating the Multi-Zone Supervisor?",
-    "a": "Three separate SDDC Manager instances",
-    "b": "Three VCF Operations Witness Nodes",
+    "a": "Three separate SDDC Manager instances, as the platform mechanism used for this requirement.",
+    "b": "Three VCF Operations Witness Nodes, within the stated VMware Cloud Foundation deployment.",
     "c": "Three vSphere Zones (each mapped to one of the three vSphere clusters)",
-    "d": "Three standalone vSphere Standard Switches",
+    "d": "Three standalone vSphere Standard Switches, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "C",
     "explanation": "Przed włączeniem 3-strefowego vSphere Supervisor administrator musi utworzyć w vCenter trzy strefy vSphere Zones i przypisać każdą strefę do osobnego klastra vSphere, aby Supervisor rozmieścił węzły Control Plane i VKS w niezależnych domenach awarii.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q145",
@@ -2327,13 +2419,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "During VCF Installer pre-deployment validation, the validation fails with a DNS mismatch error on one of the four Management Domain ESX hosts. What is the most common cause of this failure?",
     "a": "The forward A record resolves to the IP address, but the reverse PTR record is missing or resolves to a different FQDN",
-    "b": "The ESX host has too much physical RAM installed",
-    "c": "vSAN deduplication was not enabled prior to host boot",
-    "d": "VCF Automation has not yet created an All Apps Organization",
+    "b": "The ESX host has too much physical RAM installed, as the platform mechanism used for this requirement.",
+    "c": "vSAN deduplication was not enabled prior to host boot, within the stated VMware Cloud Foundation deployment.",
+    "d": "VCF Automation has not yet created an All Apps Organization, as the administrative choice for the requested outcome.",
     "e": "",
     "correct": "A",
     "explanation": "Walidacja VCF Installer wymaga pełnej spójności DNS: zarówno rekordu forward (A -> IP), jak i zwrotnego (PTR -> dokładnie ten sam FQDN). Brak lub niezgodność rekordu PTR to jedna z najczęstszych przyczyn niepowodzenia walidacji bring-up.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q147",
@@ -2343,13 +2436,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "An administrator needs to commission 12 newly installed ESX hosts into SDDC Manager quickly for a large VI Workload Domain expansion. Which commissioning method avoids manually typing each host's FQDN, credentials, storage type, and Network Pool one by one in the UI?",
     "a": "Uploading a prepared JSON host-commissioning specification file via the SDDC Manager UI or API",
-    "b": "Copying hostnames into a VCF Operations Custom Group",
-    "c": "Using vSphere Quickstart on each individual ESX host",
+    "b": "Copying hostnames into a VCF Operations Custom Group, for the workload and infrastructure scope described here.",
+    "c": "Using vSphere Quickstart on each individual ESX host, as the supported approach proposed for this configuration.",
     "d": "Adding the hosts directly into vCenter first and skipping SDDC Manager",
     "e": "",
     "correct": "A",
     "explanation": "SDDC Manager obsługuje masowe dodawanie hostów (bulk commissioning) poprzez zaimportowanie pliku JSON (przez UI lub REST API), zawierającego listę hostów, poświadczenia, typ storage oraz przypisany Network Pool.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q148",
@@ -2359,13 +2453,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Multi Select (2)",
     "question": "Before an ESX host can be decommissioned from SDDC Manager for hardware retirement, which two conditions must be met? (Choose two.)",
     "a": "The host must first be removed from its Workload Domain cluster (and placed into Unassigned state in SDDC Manager)",
-    "b": "NSX Manager must be uninstalled from the Workload Domain",
+    "b": "NSX Manager must be uninstalled from the Workload Domain, for the environment described in this scenario.",
     "c": "All running VMs and vSAN data (if applicable) must be safely evacuated from the host prior to cluster removal",
-    "d": "The entire Management Domain must be powered off",
-    "e": "All VCF Operations dashboards must be deleted",
+    "d": "The entire Management Domain must be powered off, within the stated VMware Cloud Foundation deployment.",
+    "e": "All VCF Operations dashboards must be deleted, as the administrative choice for the requested outcome.",
     "correct": "A, C",
     "explanation": "Wycofanie hosta (Decommission) w SDDC Manager wymaga wcześniejszej ewakuacji VM/danych oraz usunięcia hosta z klastra (host musi mieć status Unassigned w SDDC Manager).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q149",
@@ -2374,14 +2469,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator needs to add a second compute cluster inside an existing VI Workload Domain to support specialized GPU servers using a different vendor add-on than the first cluster. How does SDDC Manager manage ESX images for this new cluster?",
-    "a": "Additional clusters inside a Workload Domain cannot use vLCM images and must fall back to baselines",
-    "b": "GPU servers cannot be added to a VCF Workload Domain",
+    "a": "Additional clusters inside a Workload Domain cannot use vLCM images and must fall back to baselines, within the stated VMware Cloud Foundation deployment.",
+    "b": "GPU servers cannot be added to a VCF Workload Domain, as the administrative choice for the requested outcome.",
     "c": "Every cluster in a Workload Domain can be assigned its own vSphere Lifecycle Manager (vLCM) cluster image (with appropriate vendor add-on and drivers) compliant with the VCF BOM",
     "d": "All clusters across the entire VCF Fleet are forced to use the exact same hardware vendor and identical driver VIBs",
     "e": "",
     "correct": "C",
     "explanation": "W VCF 9.0 każdy klaster w obrębie Workload Domain zarządza własnym obrazem vLCM Single Image (zgodnym z bazową wersją ESX w BOM, ale z własnym Vendor Add-on i sterownikami np. dla GPU/innego producenta serwerów).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q150",
@@ -2390,14 +2486,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "An administrator is deploying an NSX Edge Cluster in a VCF Workload Domain to provide North-South connectivity for NSX VPCs and vSphere Supervisor. Which two networking details must be provided during Edge Cluster deployment? (Choose two.)",
-    "a": "Guest OS administrator passwords for every tenant Windows VM",
+    "a": "Guest OS administrator passwords for every tenant Windows VM, as the supported approach proposed for this configuration.",
     "b": "Uplink VLAN IDs, IP subnets, and BGP peer IP addresses / Autonomous System Numbers (ASNs) for the physical Top-of-Rack routers (or static next-hop routes)",
-    "c": "SMTP email credentials for VCF Operations reports",
-    "d": "Fibre Channel World Wide Port Names (WWPNs) of external SAN arrays",
-    "e": "Edge TEP (Tunnel Endpoint) IP addresses and VLAN for GENEVE overlay communication with ESX hosts",
+    "c": "SMTP email credentials for VCF Operations reports, for the environment described in this scenario, and under the same stated operational constraints.",
+    "d": "Fibre Channel World Wide Port Names (WWPNs) of external SAN arrays, as the platform mechanism used for this requirement.",
+    "e": "Edge TEP (Tunnel Endpoint) IP addresses and VLAN for GENEVE overlay communication with ESX hosts, within the stated VMware Cloud Foundation deployment.",
     "correct": "B, E",
     "explanation": "Wdrażanie klastra NSX Edge wymaga podania parametrów sieci uplinkowych (VLAN-y, podsieci, ASN i sąsiedzi BGP lub routing statyczny) oraz dedykowanej sieci/VLAN-u i adresów IP dla punktów Edge TEP (tunelowanie GENEVE z hostami ESX).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q151",
@@ -2406,14 +2503,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Zaawansowany",
     "qtype": "Single Choice",
     "question": "In a VCF 9.0 deployment running NSX on a Converged vSphere Distributed Switch (VDS), which statement accurately describes VLAN design between NSX Edge VM TEPs and ESX Host TEPs?",
-    "a": "NSX Edge VM TEPs must share the vSAN vmkernel port group without Layer 3 routing",
-    "b": "NSX Edge Nodes use VXLAN while ESX hosts use MPLS, so they cannot establish overlay tunnels together",
+    "a": "NSX Edge VM TEPs must share the vSAN vmkernel port group without Layer 3 routing, as the platform mechanism used for this requirement, and under the same stated operational constraints.",
+    "b": "NSX Edge Nodes use VXLAN while ESX hosts use MPLS, so they cannot establish overlay tunnels together, within the stated VMware Cloud Foundation deployment.",
     "c": "On a Converged VDS in VCF 9.0, NSX Edge VM TEPs can share the same VLAN as ESX Host TEPs, though placing Edge TEPs on a separate routed VLAN remains a common design choice for Layer 2 isolation",
-    "d": "NSX Edge VM TEPs do not support Jumbo Frames above 1500 MTU on a Converged VDS",
+    "d": "NSX Edge VM TEPs do not support Jumbo Frames above 1500 MTU on a Converged VDS, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "C",
     "explanation": "W nowoczesnym NSX (od 3.1.3+ / 4.x) i VCF 9.0 na Converged VDS punkty Edge VM TEP i Host TEP mogą współdzielić ten sam VLAN (w przeciwieństwie do historycznego ograniczenia na dawnym N-VDS), jednak wydzielenie osobnego rutowanego VLAN-u dla Edge TEP nadal bywa stosowane jako czytelny wzorzec separacji domen rozgłoszeniowych.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q152",
@@ -2424,12 +2522,13 @@ window.VCF_QUESTION_BANK = [
     "question": "After deploying a VCF 9.0 Management Domain, an administrator needs to configure automated file-based backups for SDDC Manager, vCenter Server, and NSX Manager to ensure recoverability. Which backup target protocol is required by VCF's native backup configuration?",
     "a": "An external SFTP server (configured with valid credentials and SSH host fingerprint)",
     "b": "A local USB flash drive plugged into ESX host 1",
-    "c": "An email inbox receiving zipped database attachments",
+    "c": "An email inbox receiving zipped database attachments, within the operational scope defined in the question.",
     "d": "An unauthenticated public FTP server over the internet",
     "e": "",
     "correct": "A",
     "explanation": "Natywna konfiguracja kopii zapasowych komponentów zarządzających VCF (SDDC Manager, vCenter, NSX Manager) wykorzystuje zewnętrzny serwer SFTP (z bezpiecznym uwierzytelnianiem i weryfikacją odcisku klucza SSH).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q153",
@@ -2438,14 +2537,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator sets up an internal HTTPS VCF Offline Depot using a self-signed TLS certificate for an air-gapped VCF 9.0 deployment. When connecting VCF Installer or VCF Operations Fleet Management to this offline depot, what must be done so bundle downloads succeed securely?",
-    "a": "Reboot all ESX hosts into Maintenance Mode",
-    "b": "Disable HTTPS and use plaintext Telnet",
-    "c": "Remove the Broadcom entitlement file completely",
+    "a": "Reboot all ESX hosts into Maintenance Mode, for the environment described in this scenario.",
+    "b": "Disable HTTPS and use plaintext Telnet, as the platform mechanism used for this requirement.",
+    "c": "Remove the Broadcom entitlement file completely, within the stated VMware Cloud Foundation deployment.",
     "d": "Import/trust the Offline Depot's CA or self-signed certificate in VCF Installer / VCF Operations Fleet Management depot settings",
     "e": "",
     "correct": "D",
     "explanation": "Przy użyciu wewnętrznego serwera VCF Offline Depot z własnym certyfikatem HTTPS (CA lub self-signed), należy dodać/zaakceptować jego certyfikat w zaufanych certyfikatach VCF Installer / VCF Operations Fleet Management, aby weryfikacja TLS podczas pobierania paczek zakończyła się powodzeniem.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q154",
@@ -2454,14 +2554,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Zaawansowany",
     "qtype": "Multi Select (2)",
     "question": "An enterprise is configuring a VCF Workload Domain cluster as a vSAN Stretched Cluster across Availability Zone 1 (AZ1) and Availability Zone 2 (AZ2). Which two requirements apply to stretching a VCF cluster? (Choose two.)",
-    "a": "vSphere HA must be permanently disabled across both Availability Zones",
-    "b": "Both Availability Zones must share a single physical Top-of-Rack switch",
+    "a": "vSphere HA must be permanently disabled across both Availability Zones, as the administrative choice for the requested outcome.",
+    "b": "Both Availability Zones must share a single physical Top-of-Rack switch, for the workload and infrastructure scope described here.",
     "c": "A vSAN Witness Appliance must be deployed in an independent third fault domain (Witness site) with L3 connectivity to both AZ1 and AZ2",
-    "d": "A stretched cluster can only use NFS v3 storage and cannot use vSAN",
+    "d": "A stretched cluster can only use NFS v3 storage and cannot use vSAN, within the operational scope defined in the question.",
     "e": "Each Availability Zone must have balanced compute and storage capacity plus appropriate inter-site RTT latency (<= 5 ms for vSAN data traffic) and bandwidth",
     "correct": "C, E",
     "explanation": "Klaster rozproszony (Stretched Cluster) w VCF wymaga zewnętrznego vSAN Witness w niezależnej trzeciej lokalizacji oraz symetrycznych zasobów w AZ1 i AZ2 z łączem międzylokalizacyjnym o niskim opóźnieniu (RTT <= 5 ms dla danych vSAN).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q155",
@@ -2473,11 +2574,12 @@ window.VCF_QUESTION_BANK = [
     "a": "SDDC Manager automatically logs into the Fibre Channel switches and creates WWPN zones via BGP",
     "b": "vSAN ESA must first be enabled on the same hosts and then converted to VMFS",
     "c": "The FC LUN must be zoned, masked, presented to all target ESX hosts, and formatted as a VMFS datastore accessible to those hosts",
-    "d": "Each ESX host must mount a different unshared local LUN",
+    "d": "Each ESX host must mount a different unshared local LUN, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "C",
     "explanation": "Dla VI Workload Domain z pamięcią główną VMFS on FC administrator pamięci masowej musi wcześniej skonfigurować zoning FC, zamaskować wspólny LUN wszystkim docelowym hostom ESX i sformatować go jako współdzielony datastore VMFS przed uruchomieniem kreatora w SDDC Manager.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q156",
@@ -2518,14 +2620,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "When enabling vSphere Supervisor on a VCF 9.0 Workload Domain that uses NSX VPC networking, what networking role does the NSX Transit Gateway perform?",
-    "a": "It serves as the NTP time source for Supervisor Control Plane VMs",
+    "a": "It serves as the NTP time source for Supervisor Control Plane VMs, as the platform mechanism used for this requirement.",
     "b": "It connects multiple VPCs inside the Project/Organization together for East-West inter-VPC routing and attaches upstream to the Provider Gateway (Tier-0) for North-South connectivity",
-    "c": "It performs vSAN disk compression on NVMe drives",
-    "d": "It replaces the physical ESX management vmkernel interface",
+    "c": "It performs vSAN disk compression on NVMe drives, as the administrative choice for the requested outcome, and under the same stated operational constraints.",
+    "d": "It replaces the physical ESX management vmkernel interface, for the workload and infrastructure scope described here, and under the same stated operational constraints.",
     "e": "",
     "correct": "B",
     "explanation": "NSX Transit Gateway łączy wiele NSX VPC w ramach projektu/organizacji (umożliwiając ruch East-West między VPC) oraz łączy je w górę z bramą zewnętrzną (Provider Gateway / Tier-0) dla ruchu North-South.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q159",
@@ -2535,13 +2638,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "An administrator deploys a VCF 9.0 Management Domain using the VCF Installer and notices the installer can now also configure VCF Operations, VCF Automation, and VCF Identity Broker during initial deployment. What major architectural benefit does this unified VCF Installer workflow provide compared to older VCF 5.x deployments?",
     "a": "It deploys the entire core private cloud management stack in a single orchestrated workflow instead of requiring separate manual post-bring-up Aria Suite Lifecycle deployments",
-    "b": "It disables NSX in the Management Domain permanently",
-    "c": "It eliminates the need for IP addresses on management appliances",
-    "d": "It removes vCenter Server from the Management Domain",
+    "b": "It disables NSX in the Management Domain permanently, as the supported approach proposed for this configuration.",
+    "c": "It eliminates the need for IP addresses on management appliances, within the operational scope defined in the question.",
+    "d": "It removes vCenter Server from the Management Domain, for the environment described in this scenario.",
     "e": "",
     "correct": "A",
     "explanation": "Zunifikowany VCF Installer w VCF 9.0 zastępuje dawny dwuetapowy proces (Cloud Builder + późniejsze ręczne wdrażanie Aria Suite Lifecycle i osobnych produktów Aria), orkiestrując wdrożenie pełnego stosu zarządzania VCF 9.0 w jednym spójnym kreatorze.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q160",
@@ -2550,14 +2654,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "Which two modern enterprise identity federation protocols are supported by the VCF Identity Broker in VCF 9.0 for integrating external Identity Providers such as Microsoft Entra ID, Okta, or Ping Identity? (Choose two.)",
-    "a": "OpenID Connect (OIDC)",
-    "b": "RADIUS dial-up PAP only",
-    "c": "Clear-text Telnet login scripts",
+    "a": "OpenID Connect (OIDC), for the environment described in this scenario.",
+    "b": "RADIUS dial-up PAP only, as the platform mechanism used for this requirement.",
+    "c": "Clear-text Telnet login scripts, within the stated VMware Cloud Foundation deployment.",
     "d": "SAML 2.0 (alongside Active Directory / LDAP/LDAPS directory integration)",
-    "e": "SNMP v1 community strings",
+    "e": "SNMP v1 community strings, for the workload and infrastructure scope described here.",
     "correct": "A, D",
     "explanation": "VCF Identity Broker wspiera nowoczesne protokoły federacji tożsamości — OIDC (OpenID Connect) oraz SAML 2.0 (oprócz integracji z Active Directory / LDAP/LDAPS), umożliwiając logowanie SSO z MFA przez Entra ID, Okta czy Ping.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q161",
@@ -2566,14 +2671,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "When replacing TLS certificates for a 3-node NSX Manager cluster or a multi-node VCF Operations cluster with a custom CA-signed certificate, which critical field MUST be populated in the Certificate Signing Request (CSR) to prevent browser and inter-component TLS trust failures?",
-    "a": "Only the physical server serial number in the Organization Unit field",
-    "b": "A blank Common Name (CN) with no SAN entries",
+    "a": "Only the physical server serial number in the Organization Unit field, as the administrative choice for the requested outcome.",
+    "b": "A blank Common Name (CN) with no SAN entries, for the workload and infrastructure scope described here.",
     "c": "Subject Alternative Names (SANs) containing the cluster Virtual IP (VIP) FQDN/IP as well as individual node FQDNs",
-    "d": "The MAC address of the Top-of-Rack switch",
+    "d": "The MAC address of the Top-of-Rack switch, within the operational scope defined in the question.",
     "e": "",
     "correct": "C",
     "explanation": "Nowoczesne przeglądarki i komunikacja między komponentami VCF wymagają poprawnych wpisów SAN (Subject Alternative Name) w certyfikacie — w przypadku klastrów HA (NSX Manager, VCF Operations) certyfikat musi zawierać FQDN/IP klastra (VIP) oraz nazwy FQDN poszczególnych węzłów.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q162",
@@ -2584,12 +2690,13 @@ window.VCF_QUESTION_BANK = [
     "question": "An administrator wants VCF to automatically rotate infrastructure service and appliance passwords every 90 days without manual intervention to satisfy corporate security compliance. Which Password Management feature should be configured?",
     "a": "Disabling password expiration permanently on all accounts",
     "b": "Manual SSH `passwd` cron jobs on each appliance",
-    "c": "Reinstalling SDDC Manager every quarter",
+    "c": "Reinstalling SDDC Manager every quarter, as the platform mechanism used for this requirement.",
     "d": "Password Auto-Rotation Schedule (policy configured in VCF Password Management)",
     "e": "",
     "correct": "D",
     "explanation": "VCF Password Management pozwala skonfigurować automatyczny harmonogram rotacji haseł (Auto-Rotation Schedule, np. co 30/60/90 dni), dzięki czemu VCF bezpiecznie i bezprzerwowo zmienia hasła i aktualizuje poświadczenia między powiązanymi komponentami.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q163",
@@ -2599,13 +2706,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "How does an air-gapped (disconnected) VCF 9.0 organization report license usage and maintain license compliance with Broadcom without connecting VCF Operations directly to the internet?",
     "a": "By exporting an offline license usage report file from VCF Operations, uploading it manually to the Broadcom portal from an internet-connected workstation, and importing the updated offline license/entitlement file back into VCF Operations",
-    "b": "By opening outbound TCP port 22 from every ESX host directly to Broadcom",
-    "c": "By disabling licensing checks using a hidden ESX kernel flag",
-    "d": "Air-gapped environments are completely unsupported in VCF 9.0",
+    "b": "By opening outbound TCP port 22 from every ESX host directly to Broadcom, as the administrative choice for the requested outcome.",
+    "c": "By disabling licensing checks using a hidden ESX kernel flag, for the workload and infrastructure scope described here, and under the same stated operational constraints.",
+    "d": "Air-gapped environments are completely unsupported in VCF 9.0, as the supported approach proposed for this configuration, and under the same stated operational constraints.",
     "e": "",
     "correct": "A",
     "explanation": "W środowiskach odizolowanych (dark-site) VCF 9.0 wspiera tryb Offline Licensing: administrator pobiera plik licencyjny z portalu Broadcom i wgrywa go w VCF Operations, a raportowanie zużycia (usage reporting) odbywa się przez eksport pliku użycia i ręczne przesłanie w portalu.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q164",
@@ -2614,14 +2722,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "What is required to connect a connected (online) VCF 9.0 instance to Broadcom's official software depot for downloading VCF upgrade bundles and patches?",
-    "a": "A local Active Directory Kerberos keytab file",
-    "b": "An anonymous HTTP connection with no authentication credentials",
+    "a": "A local Active Directory Kerberos keytab file, as the supported approach proposed for this configuration.",
+    "b": "An anonymous HTTP connection with no authentication credentials, within the operational scope defined in the question.",
     "c": "A valid Broadcom Download Token configured in VCF Operations Fleet Management / SDDC Manager depot settings",
     "d": "An NSX Edge BGP session directly to Broadcom's data center",
     "e": "",
     "correct": "C",
     "explanation": "Połączenie z oficjalnym repozytorium online Broadcom (Online Depot) wymaga wygenerowanego w portalu Broadcom Download Token (zastępującego dawne logowanie nazwą użytkownika i hasłem), który konfiguruje się w ustawieniach depotu w VCF Operations / SDDC Manager.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q165",
@@ -2630,14 +2739,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "During a VCF Lifecycle Management upgrade of a Workload Domain containing 4 ESX clusters, the maintenance window is tight and the administrator wants to upgrade two non-critical clusters simultaneously while keeping strict validation. Which LCM capability helps reduce overall ESX upgrade duration?",
-    "a": "Upgrading ESX hosts before upgrading vCenter Server",
-    "b": "Skipping SDDC Manager upgrade prechecks entirely",
-    "c": "Disabling vSphere DRS and powering off all VMs manually",
+    "a": "Upgrading ESX hosts before upgrading vCenter Server, as the platform mechanism used for this requirement.",
+    "b": "Skipping SDDC Manager upgrade prechecks entirely, within the stated VMware Cloud Foundation deployment.",
+    "c": "Disabling vSphere DRS and powering off all VMs manually, as the administrative choice for the requested outcome.",
     "d": "Cluster-level parallel upgrades / selective cluster upgrade scheduling in VCF Lifecycle Management (along with bundle pre-staging)",
     "e": "",
     "correct": "D",
     "explanation": "VCF LCM umożliwia wcześniejsze pobranie/staging paczek (bundle pre-staging) oraz równoległe lub selektywne aktualizowanie klastrów w domenie roboczej (cluster-level upgrade scheduling), co znacząco skraca całkowity czas okna serwisowego.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q166",
@@ -2646,14 +2756,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "While running Upgrade Prechecks in VCF Lifecycle Management, the precheck completes with 0 Errors (Red) and 1 Warning (Yellow) about an inactive alarm on a test VM. What is the difference between a Warning and an Error in VCF Upgrade Prechecks?",
-    "a": "Warnings automatically cancel the upgrade and roll back SDDC Manager",
+    "a": "Warnings automatically cancel the upgrade and roll back SDDC Manager, for the workload and infrastructure scope described here.",
     "b": "Errors are hard blockers that prevent starting the upgrade until resolved, whereas Warnings should be reviewed and acknowledged by the administrator but do not strictly block proceeding",
-    "c": "Both Warnings and Errors are purely informational and never block upgrades",
-    "d": "Errors are ignored automatically if the user has the Administrator role",
+    "c": "Both Warnings and Errors are purely informational and never block upgrades, within the operational scope defined in the question.",
+    "d": "Errors are ignored automatically if the user has the Administrator role, for the environment described in this scenario.",
     "e": "",
     "correct": "B",
     "explanation": "W precheckach VCF LCM błędy (Errors / Red) to twarde blokery uniemożliwiające uruchomienie aktualizacji do czasu ich naprawy, natomiast ostrzeżenia (Warnings / Yellow) wymagają weryfikacji i potwierdzenia przez administratora, ale nie blokują bezwzględnie procesu.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q167",
@@ -2678,14 +2789,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Zaawansowany",
     "qtype": "Single Choice",
     "question": "An administrator plans to import an existing standalone vCenter Server (which currently does NOT have NSX deployed) into an existing VCF 9.0 Instance as a new VI Workload Domain. What happens regarding NSX during or after the import?",
-    "a": "All running VMs are automatically deleted so NSX can be installed on empty hosts",
-    "b": "The imported vCenter permanently replaces the Management Domain vCenter",
-    "c": "Existing vCenter environments without NSX can never be imported into VCF",
+    "a": "All running VMs are automatically deleted so NSX can be installed on empty hosts, as the administrative choice for the requested outcome.",
+    "b": "The imported vCenter permanently replaces the Management Domain vCenter, for the workload and infrastructure scope described here, and under the same stated operational constraints.",
+    "c": "Existing vCenter environments without NSX can never be imported into VCF, as the supported approach proposed for this configuration, and under the same stated operational constraints.",
     "d": "The vCenter can be imported cleanly into VCF inventory, and VCF/NSX integration can be deployed or associated as part of bringing the workload domain under full VCF management without migrating running VMs",
     "e": "",
     "correct": "D",
     "explanation": "VCF 9.0 obsługuje import istniejących instancji vCenter (zarówno z istniejącym NSX, jak i bez NSX) jako domen roboczych VI Workload Domain, bez konieczności migrowania czy wyłączania działających maszyn wirtualnych.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q169",
@@ -2694,14 +2806,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "Why does VMware recommend deploying the External 3-Node High Availability VCF Identity Broker cluster rather than the Embedded mode for large multi-instance production VCF 9.0 Fleets?",
-    "a": "Because External mode runs on bare-metal physical switches instead of VMs",
+    "a": "Because External mode runs on bare-metal physical switches instead of VMs, within the operational scope defined in the question.",
     "b": "Because the external 3-node cluster provides dedicated multi-node High Availability, higher authentication scale, and fault isolation independent of the Management Domain vCenter appliance",
-    "c": "Because Embedded mode does not support usernames longer than 8 characters",
-    "d": "Because Embedded mode cannot integrate with VCF Operations",
+    "c": "Because Embedded mode does not support usernames longer than 8 characters, as the platform mechanism used for this requirement.",
+    "d": "Because Embedded mode cannot integrate with VCF Operations, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "B",
     "explanation": "Zewnętrzny 3-węzłowy klaster VCF Identity Broker zapewnia wysoką dostępność (HA), większą skalę dla wielu instancji i tenantów oraz niezależność od pojedynczej maszyny vCenter domeny zarządzającej.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q170",
@@ -2713,11 +2826,12 @@ window.VCF_QUESTION_BANK = [
     "a": "Creating a guest OS Windows Firewall rule inside an application VM",
     "b": "Managing Fleet-wide VCF licensing, VCF Single Sign-On (SSO), and multi-instance inventory governance",
     "c": "Managing lifecycle upgrades of VCF Operations, VCF Operations for Logs, VCF Operations for Networks, and VCF Automation",
-    "d": "Configuring a single VM's virtual floppy drive",
+    "d": "Configuring a single VM's virtual floppy drive, as the supported approach proposed for this configuration.",
     "e": "Attaching a local CD-ROM ISO image to a single guest VM",
     "correct": "B, C",
     "explanation": "Warstwa VCF Operations Fleet Management odpowiada za zadania na poziomie całej floty: cykl życia komponentów zarządzających (Operations, Logs, Networks, Automation, Identity Broker), centralne licencjonowanie, VCF SSO oraz zarządzanie wieloma instancjami VCF.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q171",
@@ -2726,14 +2840,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator observes that a VCF 9.0 Fleet contains two separate VCF Instances (Site-East and Site-West). When planning a major release upgrade of the entire VCF Fleet, which layer is upgraded FIRST?",
-    "a": "The tenant VKS worker nodes inside VCF Automation",
-    "b": "The vSAN Witness Appliance before all other software",
+    "a": "The tenant VKS worker nodes inside VCF Automation, as the supported approach proposed for this configuration.",
+    "b": "The vSAN Witness Appliance before all other software, within the operational scope defined in the question.",
     "c": "VCF Operations Fleet Management (and VCF Operations / Fleet management components) before upgrading SDDC Manager and the underlying VCF Instances",
-    "d": "The ESX hosts in VI Workload Domain 2 at Site-West",
+    "d": "The ESX hosts in VI Workload Domain 2 at Site-West, as the platform mechanism used for this requirement.",
     "e": "",
     "correct": "C",
     "explanation": "W architekturze VCF 9.0 kolejność aktualizacji idzie od górnej warstwy zarządzania flotą w dół: najpierw VCF Operations / Fleet Management (komponenty warstwy floty), następnie w instancjach SDDC Manager, a potem domena zarządzająca i domeny robocze (NSX -> vCenter -> ESX).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q172",
@@ -2742,14 +2857,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VCF 9.0 licensing, which statement accurately describes add-on services such as VMware vDefend Firewall/ATP, VMware Live Recovery, or VMware Avi Load Balancer?",
-    "a": "They are automatically unlocked for free with any single-host ESX evaluation key",
-    "b": "They require uninstalling NSX from the Workload Domain",
+    "a": "They are automatically unlocked for free with any single-host ESX evaluation key, as the platform mechanism used for this requirement.",
+    "b": "They require uninstalling NSX from the Workload Domain, within the stated VMware Cloud Foundation deployment.",
     "c": "They are specialized add-on services licensed separately from the core VCF 9.0 entitlement and tracked/assigned through centralized license management",
-    "d": "They are discontinued and cannot be used alongside VCF 9.0",
+    "d": "They are discontinued and cannot be used alongside VCF 9.0, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "C",
     "explanation": "Podstawowa licencja VCF 9.0 obejmuje rdzeń platformy (vSphere/ESX, vCenter, vSAN, NSX core, HCX, VCF Operations, VCF Automation), natomiast zaawansowane dodatki jak VMware vDefend (DFW/ATP), VMware Live Recovery czy VMware Avi Load Balancer to oddzielnie licencjonowane add-ony.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q173",
@@ -2759,13 +2875,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "An administrator adds a new Active Directory group `VCF-NetOps` via VCF Identity Broker and wants its members to manage NSX Gateways, Segments, and VPCs without having full administrative control over vSAN storage or ESX host patching. How should access be configured?",
     "a": "Grant root SSH access to all ESX hosts in the Management Domain",
-    "b": "Share the built-in `admin@local` password with every network engineer",
-    "c": "Add the group to the `vCenter Administrators` and `SDDC Superuser` groups",
+    "b": "Share the built-in `admin@local` password with every network engineer, as the supported approach proposed for this configuration.",
+    "c": "Add the group to the `vCenter Administrators` and `SDDC Superuser` groups, within the operational scope defined in the question.",
     "d": "Assign the `VCF-NetOps` group to an appropriate Network Administrator / NSX-scoped RBAC role rather than global Fleet Administrator",
     "e": "",
     "correct": "D",
     "explanation": "Poprawna konfiguracja RBAC w VCF polega na zmapowaniu grupy katalogowej z VCF Identity Broker do dedykowanej roli sieciowej (np. Network Administrator / NSX role) zgodnie z zasadą najmniejszych uprawnień (Least Privilege).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q174",
@@ -2776,12 +2893,13 @@ window.VCF_QUESTION_BANK = [
     "question": "An administrator needs to retrieve a system-generated appliance password alias for a VCF Automation node managed by VCF Operations Fleet Management to perform an approved console diagnostic task. Where can this credential be inspected securely?",
     "a": "In VCF Operations under Fleet Management -> Lifecycle -> VCF Management -> Components (node details / password alias in Locker)",
     "b": "By querying the public DNS TXT record for the VCF Automation FQDN",
-    "c": "In plaintext inside the VCF Installer ISO filename",
-    "d": "Inside the vSphere Supervisor Kubernetes ConfigMap `default/passwords`",
+    "c": "In plaintext inside the VCF Installer ISO filename, within the stated VMware Cloud Foundation deployment.",
+    "d": "Inside the vSphere Supervisor Kubernetes ConfigMap `default/passwords`, as the administrative choice for the requested outcome.",
     "e": "",
     "correct": "A",
     "explanation": "W VCF 9.0 hasła systemowe i aliasy poświadczeń komponentów floty (takich jak VCF Automation czy Identity Broker) są bezpiecznie przechowywane w VCF Operations -> Fleet Management -> Lifecycle -> VCF Management -> Components (oraz w Password Management / Locker).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q175",
@@ -2791,13 +2909,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "A VCF Operations analytics cluster consists of 1 Primary node and 1 Primary Replica node (HA enabled), and now needs additional capacity to monitor 25,000 newly onboarded objects across three new Workload Domains. Which node type should be added to scale out analytics and data storage capacity?",
     "a": "Additional Data Nodes (matching the size of existing analytics nodes)",
-    "b": "Additional Witness Nodes",
-    "c": "A second Primary Node",
-    "d": "Additional VCF Installer appliances",
+    "b": "Additional Witness Nodes, for the workload and infrastructure scope described here.",
+    "c": "A second Primary Node, as the supported approach proposed for this configuration.",
+    "d": "Additional VCF Installer appliances, within the operational scope defined in the question.",
     "e": "",
     "correct": "A",
     "explanation": "Skalowanie poziome (scale-out) klastra analitycznego VCF Operations odbywa się poprzez dodawanie węzłów Data Nodes (o tym samym rozmiarze/profilu co istniejące węzły Primary/Replica). Węzeł Witness służy wyłącznie do kworum w Continuous Availability (CA).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q176",
@@ -2806,14 +2925,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An organization deploys two VCF Operations Cloud Proxy appliances in a remote data center to monitor local vCenter and NSX instances. How does an administrator configure automatic collector failover so telemetry collection continues seamlessly if one Cloud Proxy goes offline?",
-    "a": "Install VCF Operations for Logs inside the Cloud Proxy",
-    "b": "Assign the same static IP address to both Cloud Proxy appliances",
+    "a": "Install VCF Operations for Logs inside the Cloud Proxy, within the operational scope defined in the question.",
+    "b": "Assign the same static IP address to both Cloud Proxy appliances, for the environment described in this scenario.",
     "c": "Place both Cloud Proxies into a Collector Group and assign the remote Cloud Accounts to that Collector Group",
-    "d": "Configure vSphere Fault Tolerance on the Cloud Proxy VMs",
+    "d": "Configure vSphere Fault Tolerance on the Cloud Proxy VMs, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "C",
     "explanation": "Zgrupowanie dwóch lub więcej appliance Cloud Proxy w Collector Group i przypisanie kont chmurowych (Cloud Accounts) do tej grupy zapewnia automatyczny failover zbierania danych w przypadku awarii lub aktualizacji jednego z kolektorów.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q177",
@@ -2822,14 +2942,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VCF Operations, an administrator wants Production clusters to alert when CPU utilization exceeds 80%, while Development clusters should only alert when CPU utilization exceeds 95%—without duplicating every alert definition globally. Which VCF Operations construct enables overriding alert thresholds for specific groups of objects?",
-    "a": "Editing the ESX host `/etc/vmware/esx.conf` file",
+    "a": "Editing the ESX host `/etc/vmware/esx.conf` file, within the stated VMware Cloud Foundation deployment.",
     "b": "Custom Groups paired with inherited Policies (assigning a child Policy with higher priority to the Development Custom Group)",
-    "c": "Deleting the default Base Policy permanently",
-    "d": "Creating a separate VCF Operations cluster for every vSphere cluster",
+    "c": "Deleting the default Base Policy permanently, for the workload and infrastructure scope described here.",
+    "d": "Creating a separate VCF Operations cluster for every vSphere cluster, as the supported approach proposed for this configuration.",
     "e": "",
     "correct": "B",
     "explanation": "Mechanizm Policies z dziedziczeniem (Policy Inheritance) oraz Custom Groups (np. dynamiczna grupa 'Development' oparta na tagach lub nazwie klastra) pozwala nadpisać wybrane progi symptomów i alertów w polityce potomnej tylko dla wybranych obiektów, zachowując resztę ustawień z polityki bazowej.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q178",
@@ -2838,14 +2959,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "An administrator creates a Custom Group in VCF Operations to automatically include all current and future virtual machines tagged with `Tier:Gold` in vCenter without having to manually add new VMs each week. Which membership option must be enabled on the Custom Group?",
-    "a": "Static manual object selection only",
-    "b": "Exclude all future objects",
-    "c": "One-time CSV import",
+    "a": "Static manual object selection only, as the supported approach proposed for this configuration.",
+    "b": "Exclude all future objects, within the operational scope defined in the question.",
+    "c": "One-time CSV import, for the environment described in this scenario.",
     "d": "Keep group membership up to date (using Dynamic Membership Criteria matching the vSphere tag `Tier:Gold`)",
     "e": "",
     "correct": "D",
     "explanation": "Zaznaczenie opcji Keep group membership up to date z kryteriami dynamicznymi (np. vSphere Tag `Tier:Gold`) sprawia, że VCF Operations automatycznie dodaje nowe i usuwa stare maszyny wirtualne z grupy w każdym cyklu odświeżania.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q179",
@@ -2870,14 +2992,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An infrastructure architect wants to simulate the capacity impact of adding 40 new database VMs (8 vCPU, 32 GB RAM each) to an existing Workload Domain cluster next quarter—and evaluate whether purchasing 2 additional ESX hosts is required. Which VCF Operations feature performs this simulation?",
-    "a": "Log Forwarding Filters",
-    "b": "Outbound SNMP Traps",
-    "c": "Compliance Regulatory Benchmarks",
+    "a": "Log Forwarding Filters, for the workload and infrastructure scope described here.",
+    "b": "Outbound SNMP Traps, as the supported approach proposed for this configuration.",
+    "c": "Compliance Regulatory Benchmarks, within the operational scope defined in the question.",
     "d": "What-If Analysis (Capacity Planning scenarios such as Workload Planning and Infrastructure Planning)",
     "e": "",
     "correct": "D",
     "explanation": "What-If Analysis w VCF Operations pozwala symulować wpływ dodania/usunięcia obciążeń (Workload Planning), rozbudowy lub wymiany hostów (Infrastructure Planning / Hardware Refresh) oraz migracji do chmury — pokazując wpływ na Time Remaining i koszty.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q181",
@@ -2886,14 +3009,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "An operations team wants VCF Operations to automatically notify their ServiceNow ticketing system and send a Slack message whenever a Critical vSAN health alert fires. Which two components must be configured in VCF Operations? (Choose two.)",
-    "a": "A vSAN Fault Domain Witness Host",
-    "b": "An NSX Tier-0 BGP Community List",
+    "a": "A vSAN Fault Domain Witness Host, for the environment described in this scenario.",
+    "b": "An NSX Tier-0 BGP Community List, as the platform mechanism used for this requirement.",
     "c": "A Notification Rule binding the target Alert Definitions / Criticality / Scope to the configured Outbound instance",
     "d": "An Outbound Settings plugin instance (e.g., Webhook / REST / ServiceNow / Slack)",
-    "e": "A vSphere Supervisor Content Library",
+    "e": "A vSphere Supervisor Content Library, for the workload and infrastructure scope described here.",
     "correct": "C, D",
     "explanation": "Automatyczne wysyłanie powiadomień o alertach z VCF Operations wymaga dwóch elementów: skonfigurowanej wtyczki wyjściowej (Outbound Settings — np. Webhook, Slack, ServiceNow, Email/SMTP) oraz reguły powiadomień (Notification Rule) określającej jakie alerty i dla jakich obiektów mają wyzwalać wysyłkę.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q182",
@@ -2902,14 +3026,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Podstawowy",
     "qtype": "Single Choice",
     "question": "In VCF Operations for Logs, what is the purpose of installing a Content Pack (such as the VMware NSX or VMware vSAN Content Pack)?",
-    "a": "It replaces the VCF Operations analytics database",
-    "b": "It installs new ESX kernel drivers on physical hosts",
+    "a": "It replaces the VCF Operations analytics database, as the administrative choice for the requested outcome.",
+    "b": "It installs new ESX kernel drivers on physical hosts, for the workload and infrastructure scope described here.",
     "c": "It provides pre-built dashboards, extracted log fields, saved queries, and alert definitions tailored to parse and visualize logs from a specific product",
-    "d": "It upgrades vCenter Server to the next major release",
+    "d": "It upgrades vCenter Server to the next major release, within the operational scope defined in the question.",
     "e": "",
     "correct": "C",
     "explanation": "Content Packs w VCF Operations for Logs to gotowe pakiety wiedzy dla konkretnych produktów (vSphere, vSAN, NSX, VCF, Cisco, F5 itp.), zawierające predefiniowane dashboardy, pola ekstrahowane (extracted fields), zapytania i alerty.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q183",
@@ -2921,11 +3046,12 @@ window.VCF_QUESTION_BANK = [
     "a": "Moving the Primary Replica node to a Cloud Proxy",
     "b": "Increasing the Wait Cycle on VCF Operations alerts",
     "c": "Configuring Log Archiving to an external NFS storage target",
-    "d": "Exporting dashboard screenshots daily to PDF",
+    "d": "Exporting dashboard screenshots daily to PDF, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "C",
     "explanation": "VCF Operations for Logs obsługuje Archiving na zewnętrzny udział NFS — bieżące logi pozostają szybko przeszukiwalne na lokalnych dyskach klastra, a starsze paczki są automatycznie archiwizowane długoterminowo na NFS (z możliwością późniejszego zaimportowania w razie audytu).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q184",
@@ -2934,14 +3060,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "Which two capabilities does VCF Operations for Networks provide to help security and network teams implement Zero Trust micro-segmentation in a VCF environment? (Choose two.)",
-    "a": "Direct provisioning of vSAN ESA NVMe disk pools",
-    "b": "Replacing the VCF Identity Broker for SAML authentication",
-    "c": "Automated physical server BIOS firmware flashing",
+    "a": "Direct provisioning of vSAN ESA NVMe disk pools, within the stated VMware Cloud Foundation deployment.",
+    "b": "Replacing the VCF Identity Broker for SAML authentication, as the administrative choice for the requested outcome.",
+    "c": "Automated physical server BIOS firmware flashing, for the workload and infrastructure scope described here.",
     "d": "Security Planning that analyzes observed traffic flows and generates recommended NSX Distributed Firewall rules (exportable directly for implementation)",
     "e": "Automated Application Discovery (identifying application tiers via network flows, vSphere tags, naming conventions, or CMDB integration)",
     "correct": "D, E",
     "explanation": "VCF Operations for Networks wspiera Zero Trust poprzez Application Discovery (wykrywanie wielowarstwowych aplikacji na podstawie przepływów, tagów, nazw lub CMDB) oraz Security Planning (analiza przepływów i generowanie gotowych rekomendacji reguł NSX Distributed Firewall).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q185",
@@ -2950,14 +3077,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "In VCF Operations Capacity Management, what is the difference between the Demand model and the Allocation model?",
-    "a": "Demand requires powering off all VMs to measure capacity",
+    "a": "Demand requires powering off all VMs to measure capacity, as the supported approach proposed for this configuration, and under the same stated operational constraints.",
     "b": "Demand calculates capacity based on actual historical resource usage (CPU/Memory consumption), whereas Allocation calculates capacity based on provisioned virtual hardware and configured overcommit ratios (e.g., 4:1 vCPU:pCPU)",
-    "c": "Allocation ignores physical host hardware limits completely",
-    "d": "Demand applies only to storage, whereas Allocation applies only to networking",
+    "c": "Allocation ignores physical host hardware limits completely, for the environment described in this scenario, and under the same stated operational constraints.",
+    "d": "Demand applies only to storage, whereas Allocation applies only to networking, as the platform mechanism used for this requirement.",
     "e": "",
     "correct": "B",
     "explanation": "W zarządzaniu pojemnością VCF Operations model Demand bazuje na faktycznym zużyciu zasobów w czasie (realne obciążenie), natomiast model Allocation bazuje na liczbie przydzielonych vCPU/vRAM i zdefiniowanych współczynnikach nadsubskrypcji (overcommit ratios, np. 4:1).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q186",
@@ -2966,14 +3094,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator wants a weekly executive PDF report containing a cluster capacity trend View and a VM rightsizing list View to be generated every Monday at 07:00 AM and emailed automatically to IT leadership. Which VCF Operations workflow achieves this?",
-    "a": "Configure a Super Metric with a 7-day wait cycle",
+    "a": "Configure a Super Metric with a 7-day wait cycle, as the platform mechanism used for this requirement.",
     "b": "Create a Report Template containing the desired Views, then configure a Report Schedule with weekly recurrence and Email distribution",
-    "c": "Enable Continuous Availability (CA) on the analytics cluster",
-    "d": "Export raw JSON logs from VCF Operations for Logs",
+    "c": "Enable Continuous Availability (CA) on the analytics cluster, as the administrative choice for the requested outcome.",
+    "d": "Export raw JSON logs from VCF Operations for Logs, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "B",
     "explanation": "W VCF Operations raporty (Report Templates) łączą wybrane widoki (Views) i dashboardy, a następnie można ustawić dla nich harmonogram (Schedules) z cyklicznym generowaniem w formacie PDF/CSV i automatyczną wysyłką na wskazane adresy email.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q187",
@@ -2983,13 +3112,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "In VCF Operations, what is the advantage of using a Dynamic Threshold (DT) rather than a Static Hard Threshold (HT) in a Symptom Definition for an e-commerce workload that has predictable high traffic every Friday evening and low traffic on Sunday mornings?",
     "a": "Dynamic Thresholds automatically learn normal cyclical/seasonal behavior patterns and trigger alerts only when metrics deviate abnormally from the learned baseline for that time period",
-    "b": "Static Hard Thresholds cannot evaluate numeric metrics",
-    "c": "Dynamic Thresholds permanently suppress all critical alerts",
-    "d": "Dynamic Thresholds eliminate the need for Cloud Accounts",
+    "b": "Static Hard Thresholds cannot evaluate numeric metrics, as the supported approach proposed for this configuration.",
+    "c": "Dynamic Thresholds permanently suppress all critical alerts, within the operational scope defined in the question.",
+    "d": "Dynamic Thresholds eliminate the need for Cloud Accounts, for the environment described in this scenario.",
     "e": "",
     "correct": "A",
     "explanation": "Dynamic Thresholds (DT) analizują historyczne wzorce cykliczne (dobowe/tygodniowe) i wyzwalają symptom dopiero wtedy, gdy wartość odbiega od normalnego zachowania o danej porze, redukując szum alertowy w porównaniu do sztywnych progów statycznych (HT).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q188",
@@ -3015,13 +3145,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "When an Organization Administrator configures an All Apps Organization in VCF Automation 9.0, what happens automatically for networking once the Provider Administrator allocates a Region and Provider Networking to that Organization?",
     "a": "A Default VPC (connected to the Regional Transit Gateway and backed by allocated IP Blocks) can be automatically provisioned so tenant Projects immediately have isolated, routable networking",
-    "b": "Every tenant user must log directly into NSX Manager to manually create BGP neighbors",
-    "c": "All VMs in the Organization are placed on the Management Domain vmkernel VLAN",
-    "d": "Networking is disabled until physical switches are re-cabled",
+    "b": "Every tenant user must log directly into NSX Manager to manually create BGP neighbors, for the workload and infrastructure scope described here.",
+    "c": "All VMs in the Organization are placed on the Management Domain vmkernel VLAN, as the supported approach proposed for this configuration.",
+    "d": "Networking is disabled until physical switches are re-cabled, within the operational scope defined in the question.",
     "e": "",
     "correct": "A",
     "explanation": "Po przypisaniu Regionu i Provider Networking (Provider Gateway + IP Blocks) do Organizacji w VCF Automation 9.0 tworzone jest Default VPC podpięte do Transit Gateway, dzięki czemu zespoły w Projektach natychmiast otrzymują gotową, izolowaną sieć z routingiem i NAT bez ręcznej konfiguracji NSX.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q190",
@@ -3030,14 +3161,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "In VCF Automation, which two consumption interfaces allow DevOps teams to provision infrastructure declaratively as code (Infrastructure-as-Code / GitOps) rather than clicking through the web Service Catalog UI? (Choose two.)",
-    "a": "vSAN Skyline Health diagnostic export",
-    "b": "ESX DCUI direct console menu via physical keyboard",
+    "a": "vSAN Skyline Health diagnostic export, within the operational scope defined in the question.",
+    "b": "ESX DCUI direct console menu via physical keyboard, for the environment described in this scenario.",
     "c": "Git repository integration (GitHub, GitLab, Bitbucket) syncing version-controlled YAML Blueprints directly into VCF Automation",
     "d": "Kubernetes API (`kubectl` / GitOps tools such as Argo CD or Flux) in All Apps Organizations, plus Terraform Provider / VCF CLI / REST API",
-    "e": "Physical switch RS-232 serial console",
+    "e": "Physical switch RS-232 serial console, as the administrative choice for the requested outcome.",
     "correct": "C, D",
     "explanation": "VCF Automation 9.0 wspiera pełną konsumpcję jako kod (IaC/GitOps): przez API Kubernetes (`kubectl`/GitOps w All Apps), Terraform Provider, VCF CLI, REST API oraz bezpośrednią synchronizację szablonów (Blueprints) z repozytoriów Git (GitHub, GitLab, Bitbucket).",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q191",
@@ -3062,14 +3194,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An Organization Administrator wants to ensure that no single development deployment can request more than 16 total vCPUs or 64 GB total memory across all resources in that deployment. Which VCF Automation policy enforces per-deployment resource caps?",
-    "a": "NSX SpoofGuard Profile",
-    "b": "vSphere Proactive HA Policy",
+    "a": "NSX SpoofGuard Profile, as the supported approach proposed for this configuration.",
+    "b": "vSphere Proactive HA Policy, within the operational scope defined in the question.",
     "c": "Deployment Limit Policy (or Resource Quota Policy scoped to the Project/Organization)",
-    "d": "Approval Policy with no approvers",
+    "d": "Approval Policy with no approvers, as the platform mechanism used for this requirement.",
     "e": "",
     "correct": "C",
     "explanation": "Deployment Limit Policy (obok Resource Quota Policy) pozwala narzucić twarde limity zasobów (CPU, pamięć, dysk, liczba VM) na pojedyncze wdrożenie lub na cały projekt/organizację.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q193",
@@ -3079,13 +3212,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "When designing extensibility in VCF Automation, how should an architect choose between Action-Based Extensibility (ABX) and VCF Automation Orchestrator (vRO) workflows?",
     "a": "Use ABX for lightweight, stateless, event-driven scripts (Python, Node.js, PowerShell) with fast execution; use Orchestrator (vRO) for complex, multi-step, stateful workflows requiring enterprise plugins, loops, error handling, and human-interaction pauses",
-    "b": "ABX cannot subscribe to Event Broker topics",
-    "c": "Orchestrator supports only Bash scripts while ABX supports only Java",
-    "d": "Use ABX exclusively for bare-metal ESX installation and Orchestrator exclusively for CSS styling",
+    "b": "ABX cannot subscribe to Event Broker topics, within the stated VMware Cloud Foundation deployment, and under the same stated operational constraints.",
+    "c": "Orchestrator supports only Bash scripts while ABX supports only Java, as the administrative choice for the requested outcome, and under the same stated operational constraints.",
+    "d": "Use ABX exclusively for bare-metal ESX installation and Orchestrator exclusively for CSS styling, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "A",
     "explanation": "ABX (Action-Based Extensibility) idealnie sprawdza się do lekkich, bezstanowych skryptów (Python, Node.js, PowerShell) reagujących na zdarzenia, natomiast VCF Automation Orchestrator (vRO) służy do złożonych, wieloetapowych, stanowych procesów biznesowych z bogatymi wtyczkami (AD, Infoblox, ServiceNow, vCenter, NSX) i zaawansowaną obsługą błędów.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q194",
@@ -3094,14 +3228,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "An administrator writes a VCF Automation YAML Blueprint (Cloud Template) that provisions a web server VM and a database VM, and needs the database VM to be fully provisioned before the web server VM boots so the web server can receive the database IP address via `cloudConfig`. How is this dependency expressed in the Blueprint?",
-    "a": "By manually powering on the web VM 10 minutes later in vCenter",
-    "b": "By disabling NSX routing during deployment",
-    "c": "By putting both VMs into two different Organizations",
+    "a": "By manually powering on the web VM 10 minutes later in vCenter, for the workload and infrastructure scope described here.",
+    "b": "By disabling NSX routing during deployment, as the supported approach proposed for this configuration.",
+    "c": "By putting both VMs into two different Organizations, within the operational scope defined in the question.",
     "d": "By referencing the database resource property (e.g., `${resource.db_vm.address}`) or using `dependsOn` in the web server resource definition",
     "e": "",
     "correct": "D",
     "explanation": "W deklaratywnych szablonach YAML (Blueprints / Cloud Templates) kolejność tworzenia zasobów definiuje się jawnie przez `dependsOn` lub niejawnie przez odwołanie do właściwości innego zasobu (np. `${resource.db_vm.address}`), co gwarantuje najpierw wdrożenie bazy i przekazanie jej adresu IP do `cloudConfig` serwera web.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q195",
@@ -3111,13 +3246,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "After authoring and testing a new multi-tier Blueprint in VCF Automation, what step must be completed before end-users in a Project can request it from the self-service Service Catalog?",
     "a": "Version and release (publish) the Blueprint, and ensure a Content Source and Content Sharing Policy expose it to the target Project",
-    "b": "Restart the VCF Operations Primary Node",
+    "b": "Restart the VCF Operations Primary Node, as the platform mechanism used for this requirement.",
     "c": "Export the Blueprint as an ISO file and upload it to a vSAN datastore",
-    "d": "Grant every end-user the global Provider Administrator role in the `system` organization",
+    "d": "Grant every end-user the global Provider Administrator role in the `system` organization, as the administrative choice for the requested outcome.",
     "e": "",
     "correct": "A",
     "explanation": "Aby użytkownicy mogli zamawiać szablon z katalogu usług (Service Catalog / Service Broker), należy go zwersionować i opublikować (Release) oraz udostępnić docelowemu Projektowi poprzez Content Source i Content Sharing Policy.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q196",
@@ -3127,13 +3263,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "A company wants all self-service sandbox VMs deployed by developers in the `Sandbox` Project to automatically expire and be destroyed after 14 days unless explicitly renewed once for an additional 7 days. Which VCF Automation policy implements this lifecycle control?",
     "a": "A Lease Policy scoped to the `Sandbox` Project with Lease = 14 days, Maximum Total Lease = 21 days, and Grace Period configured before permanent deletion",
-    "b": "A Day-2 Action Policy blocking VM creation",
-    "c": "A vSphere HA Admission Control policy",
-    "d": "An NSX Distributed Firewall Emergency rule",
+    "b": "A Day-2 Action Policy blocking VM creation, for the workload and infrastructure scope described here.",
+    "c": "A vSphere HA Admission Control policy, as the supported approach proposed for this configuration.",
+    "d": "An NSX Distributed Firewall Emergency rule, within the operational scope defined in the question.",
     "e": "",
     "correct": "A",
     "explanation": "Lease Policy w VCF Automation automatyzuje cykl życia środowisk testowych/sandboxowych: definiuje początkowy czas dzierżawy (Lease = 14 dni), maksymalny łączny czas z przedłużeniem (Maximum Total Lease = 21 dni) oraz okres karencji (Grace Period) przed trwałym usunięciem zasobów.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q197",
@@ -3143,13 +3280,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "In VCF Automation 9.0 Provider Portal, what is the difference between a Provider Content Library and an Organization-local Content Library?",
     "a": "A Provider Content Library is centrally managed by Platform/Provider Admins and shared read-only across selected tenant Organizations, whereas an Organization-local Content Library is managed by an Organization Administrator exclusively for that specific tenant",
-    "b": "Provider Content Libraries cannot store VKS Kubernetes images",
-    "c": "Organization-local Content Libraries are automatically visible to all competing tenant Organizations",
-    "d": "Provider Content Libraries can store only text files, whereas Organization libraries store only ESX ISOs",
+    "b": "Provider Content Libraries cannot store VKS Kubernetes images, for the environment described in this scenario, and under the same stated operational constraints.",
+    "c": "Organization-local Content Libraries are automatically visible to all competing tenant Organizations, as the platform mechanism used for this requirement, and under the same stated operational constraints.",
+    "d": "Provider Content Libraries can store only text files, whereas Organization libraries store only ESX ISOs, within the stated VMware Cloud Foundation deployment.",
     "e": "",
     "correct": "A",
     "explanation": "Provider Content Library jest zarządzana centralnie przez dostawcę (Provider Admin) i udostępniana wielu Organizacjom (np. zatwierdzone, utwardzone obrazy bazowe OS i VKR), natomiast lokalna biblioteka Organizacji służy wyłącznie pojedynczemu tenantowi do jego własnych obrazów aplikacji.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q198",
@@ -3158,14 +3296,15 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Zaawansowany",
     "qtype": "Single Choice",
     "question": "An administrator configures an Event Subscription in VCF Automation to send a post-deployment notification webhook to Microsoft Teams ONLY when deployments occur in the `Production` Project, avoiding noise from `Dev` and `Test` Projects. How should the subscription be scoped?",
-    "a": "Delete the `Dev` and `Test` Projects from VCF Automation",
-    "b": "Create a separate VCF Automation 3-node cluster strictly for webhooks",
+    "a": "Delete the `Dev` and `Test` Projects from VCF Automation, within the stated VMware Cloud Foundation deployment.",
+    "b": "Create a separate VCF Automation 3-node cluster strictly for webhooks, as the administrative choice for the requested outcome.",
     "c": "Set the subscription to Blocking mode with a 1-hour timeout on all projects",
     "d": "Configure a Condition Filter on the Event Subscription (e.g., matching the Project ID / event property) and set execution to Non-blocking",
     "e": "",
     "correct": "D",
     "explanation": "Subskrypcje zdarzeń (Event Subscriptions) obsługują Condition Filters (warunki filtrujące np. po `event.data.projectId` lub właściwościach zasobu) oraz tryb Non-blocking — idealny dla powiadomień powdrożeniowych (Teams/Slack), które nie muszą wstrzymywać procesu provisioningowego.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q199",
@@ -3175,13 +3314,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Multi Select (2)",
     "question": "A Provider Administrator is onboarding a new tenant Organization in VCF Automation 9.0 that must host a public-facing web application accessible from the corporate WAN via a dedicated External IP address. Which two Provider Networking configurations support inbound external access to the tenant's VPC workload? (Choose two.)",
     "a": "Configuring a Public VPC subnet or a DNAT / Load Balancer VIP rule using an IP from the allocated External IP Block",
-    "b": "Enabling vSphere Fault Tolerance on the NSX Manager VM",
-    "c": "Placing the tenant VM directly onto the vSAN vmkernel VLAN",
+    "b": "Enabling vSphere Fault Tolerance on the NSX Manager VM, within the operational scope defined in the question.",
+    "c": "Placing the tenant VM directly onto the vSAN vmkernel VLAN, for the environment described in this scenario.",
     "d": "Allocating an External IP Block (routable subnet) to the Provider Gateway / Region and exposing it to the Organization",
-    "e": "Disabling the Provider Gateway completely",
+    "e": "Disabling the Provider Gateway completely, within the stated VMware Cloud Foundation deployment.",
     "correct": "A, D",
     "explanation": "Zapewnienie ruchu przychodzącego z zewnątrz do aplikacji w VPC tenanta wymaga przydzielenia rutowalnego External IP Block przez Provider Gateway oraz użycia podsieci typu Public lub reguły DNAT / Load Balancer VIP korzystającej z tej zewnętrznej puli IP.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q200",
@@ -3191,13 +3331,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "In VCF Automation 9.0, how does integrating VCF Automation with VCF Operations enhance self-service deployments and governance?",
     "a": "It provides real-time cost/price visibility in the Service Catalog, deployment health/metrics directly inside VCF Automation, and workload optimization feedback across tenant Projects",
-    "b": "It removes the need for vSphere Supervisor in All Apps Organizations",
-    "c": "It disables all Approval and Lease Policies automatically",
-    "d": "It replaces the VCF Automation web UI with the ESX DCUI console",
+    "b": "It removes the need for vSphere Supervisor in All Apps Organizations, within the stated VMware Cloud Foundation deployment.",
+    "c": "It disables all Approval and Lease Policies automatically, as the administrative choice for the requested outcome.",
+    "d": "It replaces the VCF Automation web UI with the ESX DCUI console, for the workload and infrastructure scope described here.",
     "e": "",
     "correct": "A",
     "explanation": "Natywna integracja VCF Automation z VCF Operations dostarcza wycenę kosztów (Pricing / Cost visibility) już na etapie zamawiania w katalogu usług, podgląd zdrowia i metryk wdrożonych zasobów oraz optymalizację (rightsizing/reclaim) dla wdrożeń tenantów.",
-    "copilot_review": "reviewed"
+    "copilot_review": "reviewed",
+    "length_balanced": "yes"
   },
   {
     "id": "Q201",
@@ -3289,12 +3430,13 @@ window.VCF_QUESTION_BANK = [
     "a": "VCF supports only the industry and regulatory compliance offered by the cloud service provider.",
     "b": "VCF offers automation of operations and the ability to optimize network services.",
     "c": "VCF supports the provisioning of both VMs and containers.",
-    "d": "VCF supports only vSAN storage technology.",
+    "d": "VCF supports only vSAN storage technology, as the platform mechanism used for this requirement.",
     "e": "VCF offers manual scalability of the environment through configurations or custom scripts.",
     "correct": "B, C, F",
     "explanation": "VCF zapewnia automatyzację, obsługuje VM i kontenery oraz izolację organizacji. Nie ogranicza się wyłącznie do vSAN ani ręcznego skalowania.",
     "f": "VCF offers the ability to configure full isolation of organizations in the private cloud.",
-    "source_question": "Exam Question #6"
+    "source_question": "Exam Question #6",
+    "length_balanced": "yes"
   },
   {
     "id": "Q207",
@@ -3436,13 +3578,14 @@ window.VCF_QUESTION_BANK = [
     "question": "Which three tasks must an administrator complete to enable Audit Events in VCF Operations? (Choose three.)",
     "a": "Configure VCF Operations Content Pack in VCF Operations for Logs.",
     "b": "Enable Audit Events in VCF Operations for Logs.",
-    "c": "Enable Audit Events in VCF Operations.",
+    "c": "Enable Audit Events in VCF Operations, within the operational scope defined in the question.",
     "d": "Configure vCenter server instances in VCF Operations for Logs.",
-    "e": "Install VCF Operations for Logs.",
+    "e": "Install VCF Operations for Logs, as the platform mechanism used for this requirement.",
     "correct": "D, E, F",
     "explanation": "Wymagane są Operations for Logs, skonfigurowane instancje vCenter oraz integracja Logs z VCF Operations.",
     "f": "Configure VCF Operations for Logs Integration in VCF Operations.",
-    "source_question": "Exam Question #15"
+    "source_question": "Exam Question #15",
+    "length_balanced": "yes"
   },
   {
     "id": "Q216",
@@ -3467,16 +3610,17 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Zaawansowany",
     "qtype": "Multi Select (4)",
     "question": "An administrator must ensure that the newly created Mobile Application Backend catalog item is initially visible only to the FTA_LeadDevelopers group in the FitnessTrackerApp project. Which four additional steps are required? (Choose four.)",
-    "a": "Add the FTA_LeadDevelopers Group to the new policy.",
-    "b": "Create a new Deployment Limit Policy.",
+    "a": "Add the FTA_LeadDevelopers Group to the new policy, as the administrative choice for the requested outcome.",
+    "b": "Create a new Deployment Limit Policy, for the workload and infrastructure scope described here.",
     "c": "Configure the Scope of the new policy to be Project and select the FitnessTrackerApp project.",
-    "d": "Add the FTA_Developers Group to the policy.",
+    "d": "Add the FTA_Developers Group to the policy, within the operational scope defined in the question.",
     "e": "Add the Mobile Application Backend catalog item to the new policy.",
     "correct": "A, C, E, F",
     "explanation": "Content Sharing Policy musi wskazywać projekt FitnessTrackerApp, element katalogu i grupę FTA_LeadDevelopers.",
-    "f": "Create a new Content Sharing Policy.",
+    "f": "Create a new Content Sharing Policy, as the platform mechanism used for this requirement.",
     "g": "Configure the Scope of the new policy to be Organization.",
-    "source_question": "Exam Question #17"
+    "source_question": "Exam Question #17",
+    "length_balanced": "yes"
   },
   {
     "id": "Q218",
@@ -3519,13 +3663,14 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "An administrator needs to scale out the VMware Cloud Foundation (VCF) Automation node from a small to a medium form factor. The environment is currently deployed using the Simple VCF Automation Model. Which action should the administrator take?",
     "a": "Scale up the VCF Automation node to medium form factor using VCF Operations Console.",
-    "b": "Deploy a separate VCF Automation instance in the environment.",
+    "b": "Deploy a separate VCF Automation instance in the environment, within the operational scope defined in the question.",
     "c": "Scale out the VCF Automation deployment to a High Availability model with medium form factor.",
     "d": "Redeploy the VCF Automation node as a single medium form factor using the VCF Operations Console.",
     "e": "",
     "correct": "C",
     "explanation": "Simple działa jako jeden Small node. Zmiana na Medium wymusza przejście do 3-node High Availability model.",
-    "source_question": "Exam Question #20"
+    "source_question": "Exam Question #20",
+    "length_balanced": "yes"
   },
   {
     "id": "Q221",
@@ -3617,11 +3762,12 @@ window.VCF_QUESTION_BANK = [
     "a": "The ASYNC tool must be used to download all required upgrade bundles.",
     "b": "A proxy server was used to download bundles.",
     "c": "An offline repository was used for the upgrade bundles.",
-    "d": "SDDC Manager must be upgraded first.",
+    "d": "SDDC Manager must be upgraded first, as the supported approach proposed for this configuration.",
     "e": "",
     "correct": "D",
     "explanation": "SDDC Manager jest aktualizowany pierwszy; dopiero później dostępne są bundle dla pozostałych komponentów.",
-    "source_question": "Exam Question #26"
+    "source_question": "Exam Question #26",
+    "length_balanced": "yes"
   },
   {
     "id": "Q227",
@@ -3714,14 +3860,15 @@ window.VCF_QUESTION_BANK = [
     "a": "All required VM classes are present and have the same names across all vCenter instances.",
     "b": "The vSphere Supervisor is enabled on each workload domain vCenter instance.",
     "c": "Each workload domain vCenter is integrated with an NSX Manager instance.",
-    "d": "A Region Quota is created for each region.",
+    "d": "A Region Quota is created for each region, within the stated VMware Cloud Foundation deployment.",
     "e": "All required Storage classes are present and have the same names across all vCenter instances.",
     "f": "",
     "g": "",
     "correct": "B, E",
     "explanation": "Każdy workload domain wymaga Supervisora, a klasy storage muszą mieć spójne nazwy we wszystkich vCenter.",
     "source_question": "Exam Question #32",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   },
   {
     "id": "Q233",
@@ -3768,7 +3915,7 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (4)",
     "question": "An administrator must create a new VM-based application project in the Development tenant while minimizing ongoing project membership management. Which four steps are required? (Choose four.)",
-    "a": "Create a new Project.",
+    "a": "Create a new Project, as the platform mechanism used for this requirement.",
     "b": "Log in to the Development tenant as an Organization Administrator.",
     "c": "Assign Project Administrators and Project Members using Active Directory Groups.",
     "d": "Log in to the Development tenant as a Project Administrator.",
@@ -3778,7 +3925,8 @@ window.VCF_QUESTION_BANK = [
     "correct": "A, B, C, G",
     "explanation": "Projekt tworzy Organization Administrator; grupy AD zmniejszają administrację, a Cloud Zone udostępnia zasoby.",
     "source_question": "Exam Question #35",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   },
   {
     "id": "Q236",
@@ -3811,12 +3959,13 @@ window.VCF_QUESTION_BANK = [
     "c": "Assign licenses to vCenter instances and NSX Manager from VCF Operations.",
     "d": "Generate a separate key for every component.",
     "e": "Add license keys from VCF Business Services to VCF Operations.",
-    "f": "Assign licenses only to vCenter instances.",
+    "f": "Assign licenses only to vCenter instances, as the supported approach proposed for this configuration.",
     "g": "",
     "correct": "B, C, E",
     "explanation": "Należy zarejestrować Operations, dodać licencje i przypisać je do zarządzanych zasobów.",
     "source_question": "Exam Question #37",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   },
   {
     "id": "Q238",
@@ -3921,8 +4070,8 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Multi Select (3)",
     "question": "An administrator must configure pricing so CPU, memory, and storage costs are the same across all clusters, while VM setup charges apply only to the SAP HANA cluster. Which three settings satisfy the requirements? (Choose three.)",
     "a": "Create a Resources policy under Base Settings and define CPU, memory, and storage costs.",
-    "b": "Set the Resources policy as default.",
-    "c": "Set Default Policy as default.",
+    "b": "Set the Resources policy as default, as the supported approach proposed for this configuration.",
+    "c": "Set Default Policy as default, within the operational scope defined in the question.",
     "d": "Create a policy under Resources and define VM setup charges for SAP HANA.",
     "e": "Create a policy under Default Policy and define VM setup charges for SAP HANA.",
     "f": "Create a policy under Base Settings and define VM setup charges for SAP HANA.",
@@ -3930,7 +4079,8 @@ window.VCF_QUESTION_BANK = [
     "correct": "A, B, D",
     "explanation": "Bazowe koszty definiuje domyślna polityka Resources, a SAP HANA otrzymuje własne nadpisanie setup charge.",
     "source_question": "Exam Question #43",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   },
   {
     "id": "Q244",
@@ -4093,7 +4243,7 @@ window.VCF_QUESTION_BANK = [
     "question": "A Distributed Transit Gateway uses VLANs and external subnets to connect an NSX VPC to physical routers. What prerequisite is required?",
     "a": "All workload hosts must access the Edge TEP network.",
     "b": "All workload hosts must access the VLANs used by the Distributed TGW.",
-    "c": "Two BGP peers must already exist.",
+    "c": "Two BGP peers must already exist, as the supported approach proposed for this configuration.",
     "d": "A Transport Node Profile must be attached to the cluster.",
     "e": "",
     "f": "",
@@ -4101,7 +4251,8 @@ window.VCF_QUESTION_BANK = [
     "correct": "B",
     "explanation": "Hosty workloadów muszą mieć dostęp do VLAN-ów używanych przez Distributed TGW.",
     "source_question": "Exam Question #52",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   },
   {
     "id": "Q253",
@@ -4110,17 +4261,18 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (2)",
     "question": "Which two tasks must be completed before deploying a new workload domain in an existing VCF instance? (Choose two.)",
-    "a": "Commission hosts from VCF Installer.",
+    "a": "Commission hosts from VCF Installer, within the operational scope defined in the question.",
     "b": "Commission hosts from the new workload domain vCenter.",
     "c": "Commission hosts into the existing VCF instance from the management domain vCenter.",
     "d": "Pre-install a supported ESX version using a valid ISO image.",
-    "e": "Install ESX with VCF Installer.",
+    "e": "Install ESX with VCF Installer, as the administrative choice for the requested outcome.",
     "f": "",
     "g": "",
     "correct": "C, D",
     "explanation": "Hosty muszą mieć wspieraną wersję ESX i zostać commissioned do istniejącej instancji przed utworzeniem workload domain.",
     "source_question": "Exam Question #53",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   },
   {
     "id": "Q254",
@@ -4132,14 +4284,15 @@ window.VCF_QUESTION_BANK = [
     "a": "Create an All Applications organization in the organization portal.",
     "b": "Create a VM Applications organization in the organization portal.",
     "c": "Create the new Organization for VM Applications in the VCF Automation Provider Management Portal.",
-    "d": "Create the organization through the Fleet Management API.",
+    "d": "Create the organization through the Fleet Management API, as the supported approach proposed for this configuration.",
     "e": "",
     "f": "",
     "g": "",
     "correct": "C",
     "explanation": "Provider Management Portal tworzy Organization for VM Applications spełniającą te wymagania.",
     "source_question": "Exam Question #54",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   },
   {
     "id": "Q255",
@@ -4376,7 +4529,7 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Single Choice",
     "question": "Which statement describes Harbor?",
-    "a": "An image scanner that automatically patches images.",
+    "a": "An image scanner that automatically patches images, within the operational scope defined in the question.",
     "b": "The former name of Bitnami and an image catalog.",
     "c": "An open-source registry securing artifacts with policies, RBAC, vulnerability scanning, and signing.",
     "d": "A validator requiring all images to come from GitHub.",
@@ -4386,7 +4539,8 @@ window.VCF_QUESTION_BANK = [
     "correct": "C",
     "explanation": "Harbor jest bezpiecznym rejestrem OCI z RBAC, skanowaniem i podpisywaniem.",
     "source_question": "Exam Question #67",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   },
   {
     "id": "Q268",
@@ -4395,17 +4549,18 @@ window.VCF_QUESTION_BANK = [
     "difficulty": "Średni",
     "qtype": "Multi Select (3)",
     "question": "An administrator must share a VCF Operations dashboard with a specific group for three months, automatically revoke access, and require authentication. Which three steps are required? (Choose three.)",
-    "a": "Grant access for 3 months.",
+    "a": "Grant access for 3 months, within the stated VMware Cloud Foundation deployment.",
     "b": "Schedule and send a report using the dashboard as a view.",
-    "c": "Create embedded code for the dashboard.",
-    "d": "Grant users access to the dashboard.",
-    "e": "Use Identity Broker to authenticate users.",
+    "c": "Create embedded code for the dashboard, for the workload and infrastructure scope described here.",
+    "d": "Grant users access to the dashboard, as the supported approach proposed for this configuration.",
+    "e": "Use Identity Broker to authenticate users, within the operational scope defined in the question.",
     "f": "Publish the embedded code on the intranet.",
     "g": "",
     "correct": "A, D, E",
     "explanation": "Należy ustawić czas dostępu, przyznać uprawnienia i uwierzytelniać przez Identity Broker.",
     "source_question": "Exam Question #68",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   },
   {
     "id": "Q269",
@@ -4491,15 +4646,16 @@ window.VCF_QUESTION_BANK = [
     "qtype": "Single Choice",
     "question": "What is the purpose of Istio Service Mesh?",
     "a": "Provide an infrastructure layer that makes communication between applications possible, structured, and observable.",
-    "b": "Provide service discovery across multiple clusters.",
+    "b": "Provide service discovery across multiple clusters, for the workload and infrastructure scope described here.",
     "c": "Provide autoscaling and load balancing across clusters and sites.",
-    "d": "Provide a centralized global routing table.",
+    "d": "Provide a centralized global routing table, within the operational scope defined in the question.",
     "e": "",
     "f": "",
     "g": "",
     "correct": "A",
     "explanation": "Istio tworzy obserwowalną i kontrolowaną warstwę komunikacji service-to-service.",
     "source_question": "Exam Question #73",
-    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available"
+    "answer_status": "Reviewed by Copilot against Broadcom/primary documentation where available",
+    "length_balanced": "yes"
   }
 ];
